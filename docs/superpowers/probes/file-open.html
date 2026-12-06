@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>拼写练习 · 本地文件自查</title>
+<style>
+body{max-width:38rem;margin:2rem auto;padding:0 1rem;color:#203e50;background:#faf9ee;font:1rem/1.7 system-ui,sans-serif}
+button,label{display:inline-block;margin:.25rem;padding:.55rem .75rem;font:inherit}
+output{display:block;padding:.5rem;background:#fff;border:1px solid #aba;border-radius:.35rem;overflow-wrap:anywhere}
+</style>
+<h1>本地文件自查</h1>
+<p>把这份 HTML 保存到 iPad 的“文件”。断开网络，打开它。如果下面一直写着“等待运行”，当前打开方式只能预览页面。</p>
+<p id="script">等待运行</p>
+<ol>
+<li>点“写入测试记录”，记下出现的编号。关掉页面，再用相同方式打开同一文件，看编号是否还在。</li>
+<li>点“导出测试备份”，保存 JSON 文件。清除测试记录，再点“选择备份”打开刚才的 JSON，看原编号是否回来。</li>
+</ol>
+<p>此页只操作专用的测试档案。</p>
+<output id="record" aria-label="当前测试编号">尚无编号</output>
+<p id="status" role="status"></p>
+<button type="button" id="write" disabled>写入测试记录</button>
+<button type="button" id="save" disabled>导出测试备份</button>
+<button type="button" id="clear" disabled>清除测试记录</button>
+<label>选择备份 <input type="file" id="import" accept=".json,application/json" disabled></label>
+<script>
+(() => {
+  const byId = id => document.getElementById(id);
+  const status = message => { byId('status').textContent = message; };
+  const format = 'wordspell-file-probe-v1';
+  let database, record = '';
+  const ownStore = 'fileCheck';
+  byId('script').textContent = '页面脚本已运行。';
+
+  function refresh() {
+    byId('record').textContent = record || '尚无编号';
+    byId('write').disabled = false;
+    byId('import').disabled = false;
+    byId('save').disabled = !record;
+    byId('clear').disabled = !record;
+  }
+  function openDatabase() {
+    return new Promise((resolve, reject) => {
+      const request = indexedDB.open('wordspell-file-capability-probe-v1', 1);
+      request.onupgradeneeded = () => request.result.createObjectStore(ownStore);
+      request.onerror = () => reject(request.error);
+      request.onsuccess = () => resolve(request.result);
+    });
+  }
+  function access(mode, operation) {
+    return new Promise((resolve, reject) => {
+      const tx = database.transaction(ownStore, mode);
+      const request = operation(tx.objectStore(ownStore));
+      tx.oncomplete = () => resolve(request.result);
+      tx.onabort = () => reject(tx.error);
+      tx.onerror = () => reject(tx.error);
+    });
+  }
+  async function setRecord(next, message) {
+    if (database) {
+      try {
+        await access('readwrite', store => next ? store.put(next, 'record') : store.delete('record'));
+      } catch {
+        status('写入失败，原记录保留。');
+        return;
+      }
+    }
+    record = next;
+    refresh();
+    status(database ? message : '只能临时练习。请导出备份后再关闭。');
+  }
+  byId('write').onclick = () => setRecord('test-' + Date.now() + '-' + Math.random().toString(36).slice(2,8), '已写入本机。');
+  byId('clear').onclick = () => setRecord('', '尚无测试记录。');
+  byId('save').onclick = () => {
+    const blob = new Blob([JSON.stringify({format, record})], {type:'application/json'});
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement('a');
+    link.href = url;
+    link.download = 'wordspell-file-check.json';
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 60000);
+  };
+  byId('import').onchange = async event => {
+    const input = event.target;
+    const file = input.files[0];
+    if (!file) return;
+    try {
+      const item = JSON.parse(await file.text());
+      if (item?.format !== format || typeof item.record !== 'string' || !/^test-\d+-[a-z0-9]{1,6}$/.test(item.record))
+        throw new Error('invalid');
+      await setRecord(item.record, '备份已导入本机。');
+    } catch {
+      status('文件格式有误，原记录保留。');
+    } finally {
+      input.value = '';
+    }
+  };
+  async function initialize() {
+    try {
+      database = await openDatabase();
+      record = await access('readonly', store => store.get('record')) || '';
+      status(record ? '已读回本机记录。' : '尚无测试记录。');
+    } catch {
+      database?.close();
+      database = null;
+      status('只能临时练习。请导出备份后再关闭。');
+    }
+    refresh();
+  }
+  initialize();
+})();
+</script>
+</html>

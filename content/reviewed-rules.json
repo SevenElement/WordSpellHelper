@@ -1,0 +1,261 @@
+{
+  "version": 1,
+  "reviewed": [
+    {
+      "id": "lamb-low-tail",
+      "word": "lamb",
+      "level": "low",
+      "rulesVersion": 1,
+      "blanks": [
+        {
+          "start": 3,
+          "length": 1,
+          "answer": "b",
+          "options": [
+            "b",
+            "k",
+            "v",
+            "z"
+          ],
+          "practicePoint": "词尾 b"
+        }
+      ]
+    },
+    {
+      "id": "knee-low-start",
+      "word": "knee",
+      "level": "low",
+      "rulesVersion": 1,
+      "blanks": [
+        {
+          "start": 0,
+          "length": 1,
+          "answer": "k",
+          "options": [
+            "n",
+            "g",
+            "k",
+            "w"
+          ],
+          "practicePoint": "开头不发音的 k"
+        }
+      ]
+    },
+    {
+      "id": "write-low-start",
+      "word": "write",
+      "level": "low",
+      "rulesVersion": 1,
+      "blanks": [
+        {
+          "start": 0,
+          "length": 1,
+          "answer": "w",
+          "options": [
+            "r",
+            "k",
+            "n",
+            "w"
+          ],
+          "practicePoint": "开头的 wr"
+        }
+      ]
+    },
+    {
+      "id": "receive-medium-ei",
+      "word": "receive",
+      "level": "medium",
+      "rulesVersion": 1,
+      "blanks": [
+        {
+          "start": 3,
+          "length": 2,
+          "answer": "ei",
+          "options": [
+            "ei",
+            "ie",
+            "ee",
+            "ea"
+          ],
+          "practicePoint": "receive 中的 ei"
+        }
+      ]
+    },
+    {
+      "id": "apple-medium-pp",
+      "word": "apple",
+      "level": "medium",
+      "rulesVersion": 1,
+      "blanks": [
+        {
+          "start": 1,
+          "length": 2,
+          "answer": "pp",
+          "options": [
+            "pp",
+            "p",
+            "bb",
+            "pl"
+          ],
+          "practicePoint": "apple 中的双写 p"
+        }
+      ]
+    },
+    {
+      "id": "birthday-medium-th",
+      "word": "birthday",
+      "level": "medium",
+      "rulesVersion": 1,
+      "blanks": [
+        {
+          "start": 3,
+          "length": 2,
+          "answer": "th",
+          "options": [
+            "th",
+            "ht",
+            "sh",
+            "ch"
+          ],
+          "practicePoint": "birthday 中的 th"
+        }
+      ]
+    },
+    {
+      "id": "birthday-medium-ay",
+      "word": "birthday",
+      "level": "medium",
+      "rulesVersion": 1,
+      "blanks": [
+        {
+          "start": 6,
+          "length": 2,
+          "answer": "ay",
+          "options": [
+            "ai",
+            "ae",
+            "ei",
+            "ay"
+          ],
+          "practicePoint": "birthday 词尾的 ay"
+        }
+      ]
+    },
+    {
+      "id": "birthday-medium-day",
+      "word": "birthday",
+      "level": "medium",
+      "rulesVersion": 1,
+      "blanks": [
+        {
+          "start": 5,
+          "length": 3,
+          "answer": "day",
+          "options": [
+            "day",
+            "dai",
+            "dei",
+            "doy"
+          ],
+          "practicePoint": "birthday 词尾的 day"
+        }
+      ]
+    },
+    {
+      "id": "necessary-high",
+      "word": "necessary",
+      "level": "high",
+      "rulesVersion": 1,
+      "blanks": [
+        {
+          "start": 2,
+          "length": 1,
+          "answer": "c",
+          "options": [
+            "c",
+            "cc",
+            "s",
+            "ss"
+          ],
+          "practicePoint": "necessary 中的 c"
+        },
+        {
+          "start": 4,
+          "length": 2,
+          "answer": "ss",
+          "options": [
+            "s",
+            "ss",
+            "c",
+            "cc"
+          ],
+          "practicePoint": "necessary 中的双写 s"
+        }
+      ]
+    },
+    {
+      "id": "tomorrow-high",
+      "word": "tomorrow",
+      "level": "high",
+      "rulesVersion": 1,
+      "blanks": [
+        {
+          "start": 2,
+          "length": 1,
+          "answer": "m",
+          "options": [
+            "mm",
+            "n",
+            "m",
+            "nn"
+          ],
+          "practicePoint": "tomorrow 中的 m"
+        },
+        {
+          "start": 4,
+          "length": 2,
+          "answer": "rr",
+          "options": [
+            "r",
+            "rr",
+            "ll",
+            "l"
+          ],
+          "practicePoint": "tomorrow 中的双写 r"
+        }
+      ]
+    },
+    {
+      "id": "different-high",
+      "word": "different",
+      "level": "high",
+      "rulesVersion": 1,
+      "blanks": [
+        {
+          "start": 2,
+          "length": 2,
+          "answer": "ff",
+          "options": [
+            "v",
+            "f",
+            "ff",
+            "ph"
+          ],
+          "practicePoint": "different 中的双写 f"
+        },
+        {
+          "start": 6,
+          "length": 2,
+          "answer": "en",
+          "options": [
+            "an",
+            "in",
+            "on",
+            "en"
+          ],
+          "practicePoint": "different 中的 en"
+        }
+      ]
+    }
+  ]
+}

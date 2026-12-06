@@ -1,0 +1,8005 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "word": "about",
+      "meaning": "关于"
+    },
+    {
+      "word": "above",
+      "meaning": "在上方"
+    },
+    {
+      "word": "accept",
+      "meaning": "接受"
+    },
+    {
+      "word": "accident",
+      "meaning": "意外"
+    },
+    {
+      "word": "ache",
+      "meaning": "疼痛"
+    },
+    {
+      "word": "across",
+      "meaning": "横穿"
+    },
+    {
+      "word": "act",
+      "meaning": "表演"
+    },
+    {
+      "word": "active",
+      "meaning": "活跃的"
+    },
+    {
+      "word": "actor",
+      "meaning": "演员"
+    },
+    {
+      "word": "add",
+      "meaning": "相加"
+    },
+    {
+      "word": "address",
+      "meaning": "地址"
+    },
+    {
+      "word": "adult",
+      "meaning": "成年人"
+    },
+    {
+      "word": "adventure",
+      "meaning": "探险"
+    },
+    {
+      "word": "afraid",
+      "meaning": "害怕的"
+    },
+    {
+      "word": "after",
+      "meaning": "在……之后"
+    },
+    {
+      "word": "afternoon",
+      "meaning": "下午"
+    },
+    {
+      "word": "again",
+      "meaning": "再次"
+    },
+    {
+      "word": "against",
+      "meaning": "靠着"
+    },
+    {
+      "word": "age",
+      "meaning": "年龄"
+    },
+    {
+      "word": "agree",
+      "meaning": "同意"
+    },
+    {
+      "word": "airplane",
+      "meaning": "飞机"
+    },
+    {
+      "word": "airport",
+      "meaning": "机场"
+    },
+    {
+      "word": "album",
+      "meaning": "相册"
+    },
+    {
+      "word": "all",
+      "meaning": "全部"
+    },
+    {
+      "word": "alligator",
+      "meaning": "短吻鳄"
+    },
+    {
+      "word": "allow",
+      "meaning": "允许"
+    },
+    {
+      "word": "almond",
+      "meaning": "杏仁"
+    },
+    {
+      "word": "almost",
+      "meaning": "几乎"
+    },
+    {
+      "word": "alone",
+      "meaning": "独自"
+    },
+    {
+      "word": "along",
+      "meaning": "沿着"
+    },
+    {
+      "word": "alphabet",
+      "meaning": "字母表"
+    },
+    {
+      "word": "already",
+      "meaning": "已经"
+    },
+    {
+      "word": "also",
+      "meaning": "也"
+    },
+    {
+      "word": "although",
+      "meaning": "虽然"
+    },
+    {
+      "word": "always",
+      "meaning": "总是"
+    },
+    {
+      "word": "ambulance",
+      "meaning": "救护车"
+    },
+    {
+      "word": "among",
+      "meaning": "在……之中"
+    },
+    {
+      "word": "amount",
+      "meaning": "数量"
+    },
+    {
+      "word": "anchor",
+      "meaning": "锚"
+    },
+    {
+      "word": "ancient",
+      "meaning": "古老的"
+    },
+    {
+      "word": "and",
+      "meaning": "和"
+    },
+    {
+      "word": "angle",
+      "meaning": "角度"
+    },
+    {
+      "word": "angry",
+      "meaning": "生气的"
+    },
+    {
+      "word": "animal",
+      "meaning": "动物"
+    },
+    {
+      "word": "ankle",
+      "meaning": "脚踝"
+    },
+    {
+      "word": "anniversary",
+      "meaning": "周年纪念日"
+    },
+    {
+      "word": "another",
+      "meaning": "另一个"
+    },
+    {
+      "word": "answer",
+      "meaning": "答案"
+    },
+    {
+      "word": "ant",
+      "meaning": "蚂蚁"
+    },
+    {
+      "word": "any",
+      "meaning": "任何"
+    },
+    {
+      "word": "anywhere",
+      "meaning": "任何地方"
+    },
+    {
+      "word": "apart",
+      "meaning": "分开"
+    },
+    {
+      "word": "apartment",
+      "meaning": "公寓"
+    },
+    {
+      "word": "ape",
+      "meaning": "猿"
+    },
+    {
+      "word": "app",
+      "meaning": "应用程序"
+    },
+    {
+      "word": "apple",
+      "meaning": "苹果"
+    },
+    {
+      "word": "apricot",
+      "meaning": "杏"
+    },
+    {
+      "word": "apron",
+      "meaning": "围裙"
+    },
+    {
+      "word": "aquarium",
+      "meaning": "水族馆"
+    },
+    {
+      "word": "argue",
+      "meaning": "争论"
+    },
+    {
+      "word": "arm",
+      "meaning": "手臂"
+    },
+    {
+      "word": "around",
+      "meaning": "围绕"
+    },
+    {
+      "word": "arrange",
+      "meaning": "排列"
+    },
+    {
+      "word": "arrive",
+      "meaning": "抵达"
+    },
+    {
+      "word": "art",
+      "meaning": "美术"
+    },
+    {
+      "word": "artist",
+      "meaning": "艺术家"
+    },
+    {
+      "word": "ash",
+      "meaning": "灰烬"
+    },
+    {
+      "word": "ask",
+      "meaning": "询问"
+    },
+    {
+      "word": "astronaut",
+      "meaning": "宇航员"
+    },
+    {
+      "word": "athlete",
+      "meaning": "运动员"
+    },
+    {
+      "word": "atlas",
+      "meaning": "地图册"
+    },
+    {
+      "word": "attach",
+      "meaning": "系上"
+    },
+    {
+      "word": "attic",
+      "meaning": "阁楼"
+    },
+    {
+      "word": "audience",
+      "meaning": "观众"
+    },
+    {
+      "word": "aunt",
+      "meaning": "姑姑"
+    },
+    {
+      "word": "author",
+      "meaning": "作者"
+    },
+    {
+      "word": "autumn",
+      "meaning": "秋天"
+    },
+    {
+      "word": "avenue",
+      "meaning": "大街"
+    },
+    {
+      "word": "avocado",
+      "meaning": "牛油果"
+    },
+    {
+      "word": "avoid",
+      "meaning": "避开"
+    },
+    {
+      "word": "awake",
+      "meaning": "醒着的"
+    },
+    {
+      "word": "award",
+      "meaning": "奖项"
+    },
+    {
+      "word": "away",
+      "meaning": "离开"
+    },
+    {
+      "word": "axe",
+      "meaning": "斧子"
+    },
+    {
+      "word": "baby",
+      "meaning": "婴儿"
+    },
+    {
+      "word": "back",
+      "meaning": "背"
+    },
+    {
+      "word": "backpack",
+      "meaning": "双肩包"
+    },
+    {
+      "word": "backward",
+      "meaning": "向后"
+    },
+    {
+      "word": "bacon",
+      "meaning": "培根"
+    },
+    {
+      "word": "badminton",
+      "meaning": "羽毛球"
+    },
+    {
+      "word": "bake",
+      "meaning": "烘烤"
+    },
+    {
+      "word": "baker",
+      "meaning": "面包师"
+    },
+    {
+      "word": "bakery",
+      "meaning": "面包店"
+    },
+    {
+      "word": "balance",
+      "meaning": "保持平衡"
+    },
+    {
+      "word": "balcony",
+      "meaning": "阳台"
+    },
+    {
+      "word": "ball",
+      "meaning": "球"
+    },
+    {
+      "word": "ballet",
+      "meaning": "芭蕾"
+    },
+    {
+      "word": "balloon",
+      "meaning": "气球"
+    },
+    {
+      "word": "bamboo",
+      "meaning": "竹子"
+    },
+    {
+      "word": "banana",
+      "meaning": "香蕉"
+    },
+    {
+      "word": "band",
+      "meaning": "乐队"
+    },
+    {
+      "word": "bandage",
+      "meaning": "绷带"
+    },
+    {
+      "word": "bank",
+      "meaning": "银行"
+    },
+    {
+      "word": "bark",
+      "meaning": "树皮"
+    },
+    {
+      "word": "barn",
+      "meaning": "谷仓"
+    },
+    {
+      "word": "baseball",
+      "meaning": "棒球"
+    },
+    {
+      "word": "basement",
+      "meaning": "地下室"
+    },
+    {
+      "word": "basket",
+      "meaning": "篮子"
+    },
+    {
+      "word": "basketball",
+      "meaning": "篮球"
+    },
+    {
+      "word": "bat",
+      "meaning": "蝙蝠；球棒"
+    },
+    {
+      "word": "bath",
+      "meaning": "洗澡"
+    },
+    {
+      "word": "bathe",
+      "meaning": "洗澡"
+    },
+    {
+      "word": "bathroom",
+      "meaning": "浴室"
+    },
+    {
+      "word": "bathtub",
+      "meaning": "浴缸"
+    },
+    {
+      "word": "battery",
+      "meaning": "电池"
+    },
+    {
+      "word": "bay",
+      "meaning": "海湾"
+    },
+    {
+      "word": "beach",
+      "meaning": "海滩"
+    },
+    {
+      "word": "beak",
+      "meaning": "鸟喙"
+    },
+    {
+      "word": "bean",
+      "meaning": "豆子"
+    },
+    {
+      "word": "bear",
+      "meaning": "熊"
+    },
+    {
+      "word": "beard",
+      "meaning": "胡须"
+    },
+    {
+      "word": "beat",
+      "meaning": "节拍"
+    },
+    {
+      "word": "beautiful",
+      "meaning": "美丽的"
+    },
+    {
+      "word": "beaver",
+      "meaning": "河狸"
+    },
+    {
+      "word": "because",
+      "meaning": "因为"
+    },
+    {
+      "word": "bed",
+      "meaning": "床"
+    },
+    {
+      "word": "bedroom",
+      "meaning": "卧室"
+    },
+    {
+      "word": "bee",
+      "meaning": "蜜蜂"
+    },
+    {
+      "word": "beef",
+      "meaning": "牛肉"
+    },
+    {
+      "word": "beet",
+      "meaning": "甜菜"
+    },
+    {
+      "word": "beetle",
+      "meaning": "甲虫"
+    },
+    {
+      "word": "before",
+      "meaning": "在……之前"
+    },
+    {
+      "word": "begin",
+      "meaning": "开始"
+    },
+    {
+      "word": "behind",
+      "meaning": "在后面"
+    },
+    {
+      "word": "believe",
+      "meaning": "相信"
+    },
+    {
+      "word": "bell",
+      "meaning": "铃"
+    },
+    {
+      "word": "belly",
+      "meaning": "肚子"
+    },
+    {
+      "word": "below",
+      "meaning": "在下方"
+    },
+    {
+      "word": "belt",
+      "meaning": "腰带"
+    },
+    {
+      "word": "bench",
+      "meaning": "长椅"
+    },
+    {
+      "word": "bend",
+      "meaning": "弯曲"
+    },
+    {
+      "word": "berry",
+      "meaning": "浆果"
+    },
+    {
+      "word": "beside",
+      "meaning": "在旁边"
+    },
+    {
+      "word": "between",
+      "meaning": "在两者之间"
+    },
+    {
+      "word": "beyond",
+      "meaning": "超出"
+    },
+    {
+      "word": "bicycle",
+      "meaning": "自行车"
+    },
+    {
+      "word": "big",
+      "meaning": "大的"
+    },
+    {
+      "word": "bike",
+      "meaning": "单车"
+    },
+    {
+      "word": "bill",
+      "meaning": "账单"
+    },
+    {
+      "word": "bin",
+      "meaning": "垃圾箱"
+    },
+    {
+      "word": "bird",
+      "meaning": "鸟"
+    },
+    {
+      "word": "birthday",
+      "meaning": "生日"
+    },
+    {
+      "word": "biscuit",
+      "meaning": "饼干"
+    },
+    {
+      "word": "bite",
+      "meaning": "咬"
+    },
+    {
+      "word": "bitter",
+      "meaning": "苦的"
+    },
+    {
+      "word": "black",
+      "meaning": "黑色"
+    },
+    {
+      "word": "blackboard",
+      "meaning": "黑板"
+    },
+    {
+      "word": "blade",
+      "meaning": "刀刃"
+    },
+    {
+      "word": "blanket",
+      "meaning": "毯子"
+    },
+    {
+      "word": "blind",
+      "meaning": "百叶窗"
+    },
+    {
+      "word": "blink",
+      "meaning": "眨眼"
+    },
+    {
+      "word": "block",
+      "meaning": "积木"
+    },
+    {
+      "word": "blood",
+      "meaning": "血液"
+    },
+    {
+      "word": "blossom",
+      "meaning": "花朵"
+    },
+    {
+      "word": "blouse",
+      "meaning": "女衬衫"
+    },
+    {
+      "word": "blow",
+      "meaning": "吹"
+    },
+    {
+      "word": "blue",
+      "meaning": "蓝色"
+    },
+    {
+      "word": "blueberry",
+      "meaning": "蓝莓"
+    },
+    {
+      "word": "blunt",
+      "meaning": "钝的"
+    },
+    {
+      "word": "board",
+      "meaning": "板子"
+    },
+    {
+      "word": "boat",
+      "meaning": "小船"
+    },
+    {
+      "word": "body",
+      "meaning": "身体"
+    },
+    {
+      "word": "boil",
+      "meaning": "煮沸"
+    },
+    {
+      "word": "bold",
+      "meaning": "大胆的"
+    },
+    {
+      "word": "bone",
+      "meaning": "骨头"
+    },
+    {
+      "word": "book",
+      "meaning": "书"
+    },
+    {
+      "word": "bookstore",
+      "meaning": "书店"
+    },
+    {
+      "word": "boot",
+      "meaning": "靴子"
+    },
+    {
+      "word": "bored",
+      "meaning": "无聊的"
+    },
+    {
+      "word": "borrow",
+      "meaning": "借入"
+    },
+    {
+      "word": "boss",
+      "meaning": "老板"
+    },
+    {
+      "word": "both",
+      "meaning": "两者都"
+    },
+    {
+      "word": "bottle",
+      "meaning": "瓶子"
+    },
+    {
+      "word": "bounce",
+      "meaning": "弹起"
+    },
+    {
+      "word": "bowl",
+      "meaning": "碗"
+    },
+    {
+      "word": "bowling",
+      "meaning": "保龄球"
+    },
+    {
+      "word": "box",
+      "meaning": "盒子"
+    },
+    {
+      "word": "boxing",
+      "meaning": "拳击"
+    },
+    {
+      "word": "boy",
+      "meaning": "男孩"
+    },
+    {
+      "word": "bracelet",
+      "meaning": "手链"
+    },
+    {
+      "word": "brain",
+      "meaning": "大脑"
+    },
+    {
+      "word": "brake",
+      "meaning": "刹车"
+    },
+    {
+      "word": "branch",
+      "meaning": "树枝"
+    },
+    {
+      "word": "brave",
+      "meaning": "勇敢的"
+    },
+    {
+      "word": "bread",
+      "meaning": "面包"
+    },
+    {
+      "word": "break",
+      "meaning": "打破"
+    },
+    {
+      "word": "breakfast",
+      "meaning": "早餐"
+    },
+    {
+      "word": "breath",
+      "meaning": "气息"
+    },
+    {
+      "word": "breathe",
+      "meaning": "呼吸"
+    },
+    {
+      "word": "breeze",
+      "meaning": "微风"
+    },
+    {
+      "word": "brick",
+      "meaning": "砖"
+    },
+    {
+      "word": "bridge",
+      "meaning": "桥"
+    },
+    {
+      "word": "bright",
+      "meaning": "明亮的"
+    },
+    {
+      "word": "bring",
+      "meaning": "带来"
+    },
+    {
+      "word": "broccoli",
+      "meaning": "西兰花"
+    },
+    {
+      "word": "broom",
+      "meaning": "扫帚"
+    },
+    {
+      "word": "brother",
+      "meaning": "兄弟"
+    },
+    {
+      "word": "brown",
+      "meaning": "棕色"
+    },
+    {
+      "word": "brush",
+      "meaning": "刷子；刷"
+    },
+    {
+      "word": "bucket",
+      "meaning": "水桶"
+    },
+    {
+      "word": "bud",
+      "meaning": "花蕾"
+    },
+    {
+      "word": "build",
+      "meaning": "建造"
+    },
+    {
+      "word": "builder",
+      "meaning": "建筑工"
+    },
+    {
+      "word": "bulb",
+      "meaning": "灯泡"
+    },
+    {
+      "word": "bull",
+      "meaning": "公牛"
+    },
+    {
+      "word": "bun",
+      "meaning": "小圆面包"
+    },
+    {
+      "word": "burger",
+      "meaning": "汉堡包"
+    },
+    {
+      "word": "burn",
+      "meaning": "燃烧"
+    },
+    {
+      "word": "bury",
+      "meaning": "埋"
+    },
+    {
+      "word": "bus",
+      "meaning": "公共汽车"
+    },
+    {
+      "word": "bush",
+      "meaning": "灌木"
+    },
+    {
+      "word": "busy",
+      "meaning": "忙碌的"
+    },
+    {
+      "word": "but",
+      "meaning": "但是"
+    },
+    {
+      "word": "butter",
+      "meaning": "黄油"
+    },
+    {
+      "word": "butterfly",
+      "meaning": "蝴蝶"
+    },
+    {
+      "word": "button",
+      "meaning": "纽扣"
+    },
+    {
+      "word": "buy",
+      "meaning": "买"
+    },
+    {
+      "word": "cabbage",
+      "meaning": "卷心菜"
+    },
+    {
+      "word": "cabin",
+      "meaning": "小木屋"
+    },
+    {
+      "word": "cabinet",
+      "meaning": "储物柜"
+    },
+    {
+      "word": "cable",
+      "meaning": "电缆"
+    },
+    {
+      "word": "cafe",
+      "meaning": "咖啡馆"
+    },
+    {
+      "word": "cafeteria",
+      "meaning": "食堂"
+    },
+    {
+      "word": "cake",
+      "meaning": "蛋糕"
+    },
+    {
+      "word": "calendar",
+      "meaning": "日历"
+    },
+    {
+      "word": "calf",
+      "meaning": "小牛"
+    },
+    {
+      "word": "call",
+      "meaning": "呼叫"
+    },
+    {
+      "word": "calm",
+      "meaning": "平静的"
+    },
+    {
+      "word": "camel",
+      "meaning": "骆驼"
+    },
+    {
+      "word": "camera",
+      "meaning": "相机"
+    },
+    {
+      "word": "camp",
+      "meaning": "露营"
+    },
+    {
+      "word": "camping",
+      "meaning": "野营"
+    },
+    {
+      "word": "campsite",
+      "meaning": "营地"
+    },
+    {
+      "word": "campus",
+      "meaning": "校园"
+    },
+    {
+      "word": "candle",
+      "meaning": "蜡烛"
+    },
+    {
+      "word": "candy",
+      "meaning": "糖果"
+    },
+    {
+      "word": "canoe",
+      "meaning": "独木舟"
+    },
+    {
+      "word": "canyon",
+      "meaning": "峡谷"
+    },
+    {
+      "word": "cap",
+      "meaning": "便帽"
+    },
+    {
+      "word": "capital",
+      "meaning": "首都"
+    },
+    {
+      "word": "captain",
+      "meaning": "队长"
+    },
+    {
+      "word": "car",
+      "meaning": "汽车"
+    },
+    {
+      "word": "cardboard",
+      "meaning": "硬纸板"
+    },
+    {
+      "word": "care",
+      "meaning": "照顾"
+    },
+    {
+      "word": "careful",
+      "meaning": "小心的"
+    },
+    {
+      "word": "carefully",
+      "meaning": "小心地"
+    },
+    {
+      "word": "careless",
+      "meaning": "粗心的"
+    },
+    {
+      "word": "carpet",
+      "meaning": "地毯"
+    },
+    {
+      "word": "carrot",
+      "meaning": "胡萝卜"
+    },
+    {
+      "word": "carry",
+      "meaning": "携带"
+    },
+    {
+      "word": "cart",
+      "meaning": "手推车"
+    },
+    {
+      "word": "cartoon",
+      "meaning": "动画片"
+    },
+    {
+      "word": "cash",
+      "meaning": "现金"
+    },
+    {
+      "word": "cashier",
+      "meaning": "收银员"
+    },
+    {
+      "word": "castle",
+      "meaning": "城堡"
+    },
+    {
+      "word": "cat",
+      "meaning": "猫"
+    },
+    {
+      "word": "catch",
+      "meaning": "接住"
+    },
+    {
+      "word": "caterpillar",
+      "meaning": "毛毛虫"
+    },
+    {
+      "word": "cave",
+      "meaning": "洞穴"
+    },
+    {
+      "word": "ceiling",
+      "meaning": "天花板"
+    },
+    {
+      "word": "celebrate",
+      "meaning": "庆祝"
+    },
+    {
+      "word": "celebration",
+      "meaning": "庆祝活动"
+    },
+    {
+      "word": "celery",
+      "meaning": "芹菜"
+    },
+    {
+      "word": "cement",
+      "meaning": "水泥"
+    },
+    {
+      "word": "center",
+      "meaning": "中心"
+    },
+    {
+      "word": "centimeter",
+      "meaning": "厘米"
+    },
+    {
+      "word": "century",
+      "meaning": "世纪"
+    },
+    {
+      "word": "cereal",
+      "meaning": "早餐麦片"
+    },
+    {
+      "word": "chain",
+      "meaning": "链条"
+    },
+    {
+      "word": "chair",
+      "meaning": "椅子"
+    },
+    {
+      "word": "chalk",
+      "meaning": "粉笔"
+    },
+    {
+      "word": "champion",
+      "meaning": "冠军"
+    },
+    {
+      "word": "change",
+      "meaning": "改变；零钱"
+    },
+    {
+      "word": "chapter",
+      "meaning": "章"
+    },
+    {
+      "word": "charge",
+      "meaning": "充电"
+    },
+    {
+      "word": "charger",
+      "meaning": "充电器"
+    },
+    {
+      "word": "chart",
+      "meaning": "图表"
+    },
+    {
+      "word": "chase",
+      "meaning": "追赶"
+    },
+    {
+      "word": "chat",
+      "meaning": "聊天"
+    },
+    {
+      "word": "cheap",
+      "meaning": "便宜的"
+    },
+    {
+      "word": "check",
+      "meaning": "检查"
+    },
+    {
+      "word": "cheek",
+      "meaning": "脸颊"
+    },
+    {
+      "word": "cheer",
+      "meaning": "欢呼"
+    },
+    {
+      "word": "cheese",
+      "meaning": "奶酪"
+    },
+    {
+      "word": "cheetah",
+      "meaning": "猎豹"
+    },
+    {
+      "word": "chef",
+      "meaning": "主厨"
+    },
+    {
+      "word": "cherry",
+      "meaning": "樱桃"
+    },
+    {
+      "word": "chest",
+      "meaning": "胸部"
+    },
+    {
+      "word": "chew",
+      "meaning": "嚼"
+    },
+    {
+      "word": "chick",
+      "meaning": "小鸡"
+    },
+    {
+      "word": "chicken",
+      "meaning": "鸡肉"
+    },
+    {
+      "word": "child",
+      "meaning": "孩子"
+    },
+    {
+      "word": "chilly",
+      "meaning": "寒冷的"
+    },
+    {
+      "word": "chimney",
+      "meaning": "烟囱"
+    },
+    {
+      "word": "chimpanzee",
+      "meaning": "黑猩猩"
+    },
+    {
+      "word": "chin",
+      "meaning": "下巴"
+    },
+    {
+      "word": "chip",
+      "meaning": "薯片"
+    },
+    {
+      "word": "chocolate",
+      "meaning": "巧克力"
+    },
+    {
+      "word": "choice",
+      "meaning": "选择"
+    },
+    {
+      "word": "choir",
+      "meaning": "合唱团"
+    },
+    {
+      "word": "choose",
+      "meaning": "选择"
+    },
+    {
+      "word": "chop",
+      "meaning": "剁"
+    },
+    {
+      "word": "chopsticks",
+      "meaning": "筷子"
+    },
+    {
+      "word": "church",
+      "meaning": "教堂"
+    },
+    {
+      "word": "cinema",
+      "meaning": "电影院"
+    },
+    {
+      "word": "circle",
+      "meaning": "圆"
+    },
+    {
+      "word": "circus",
+      "meaning": "马戏团"
+    },
+    {
+      "word": "city",
+      "meaning": "城市"
+    },
+    {
+      "word": "clap",
+      "meaning": "拍手"
+    },
+    {
+      "word": "class",
+      "meaning": "班级"
+    },
+    {
+      "word": "classmate",
+      "meaning": "同班同学"
+    },
+    {
+      "word": "classroom",
+      "meaning": "教室"
+    },
+    {
+      "word": "claw",
+      "meaning": "爪子"
+    },
+    {
+      "word": "clay",
+      "meaning": "黏土"
+    },
+    {
+      "word": "clean",
+      "meaning": "打扫"
+    },
+    {
+      "word": "cleaner",
+      "meaning": "清洁工"
+    },
+    {
+      "word": "clear",
+      "meaning": "清澈的"
+    },
+    {
+      "word": "clerk",
+      "meaning": "店员"
+    },
+    {
+      "word": "clever",
+      "meaning": "聪明的"
+    },
+    {
+      "word": "click",
+      "meaning": "点击"
+    },
+    {
+      "word": "cliff",
+      "meaning": "悬崖"
+    },
+    {
+      "word": "climate",
+      "meaning": "气候"
+    },
+    {
+      "word": "climb",
+      "meaning": "攀爬"
+    },
+    {
+      "word": "climbing",
+      "meaning": "攀登"
+    },
+    {
+      "word": "clinic",
+      "meaning": "诊所"
+    },
+    {
+      "word": "clip",
+      "meaning": "夹子"
+    },
+    {
+      "word": "clock",
+      "meaning": "时钟"
+    },
+    {
+      "word": "close",
+      "meaning": "关闭"
+    },
+    {
+      "word": "closet",
+      "meaning": "壁橱"
+    },
+    {
+      "word": "cloth",
+      "meaning": "布料"
+    },
+    {
+      "word": "cloud",
+      "meaning": "云"
+    },
+    {
+      "word": "cloudy",
+      "meaning": "多云的"
+    },
+    {
+      "word": "coach",
+      "meaning": "教练"
+    },
+    {
+      "word": "coal",
+      "meaning": "煤"
+    },
+    {
+      "word": "coast",
+      "meaning": "海岸"
+    },
+    {
+      "word": "coat",
+      "meaning": "外套"
+    },
+    {
+      "word": "cocoa",
+      "meaning": "可可饮料"
+    },
+    {
+      "word": "coconut",
+      "meaning": "椰子"
+    },
+    {
+      "word": "code",
+      "meaning": "代码"
+    },
+    {
+      "word": "coffee",
+      "meaning": "咖啡"
+    },
+    {
+      "word": "coin",
+      "meaning": "硬币"
+    },
+    {
+      "word": "cold",
+      "meaning": "冷的"
+    },
+    {
+      "word": "collar",
+      "meaning": "衣领"
+    },
+    {
+      "word": "collect",
+      "meaning": "收集"
+    },
+    {
+      "word": "college",
+      "meaning": "学院"
+    },
+    {
+      "word": "color",
+      "meaning": "颜色"
+    },
+    {
+      "word": "colorful",
+      "meaning": "多彩的"
+    },
+    {
+      "word": "comb",
+      "meaning": "梳子"
+    },
+    {
+      "word": "come",
+      "meaning": "来"
+    },
+    {
+      "word": "comet",
+      "meaning": "彗星"
+    },
+    {
+      "word": "comic",
+      "meaning": "漫画"
+    },
+    {
+      "word": "common",
+      "meaning": "常见的"
+    },
+    {
+      "word": "compare",
+      "meaning": "比较"
+    },
+    {
+      "word": "compass",
+      "meaning": "指南针；圆规"
+    },
+    {
+      "word": "compete",
+      "meaning": "竞争"
+    },
+    {
+      "word": "complain",
+      "meaning": "抱怨"
+    },
+    {
+      "word": "complete",
+      "meaning": "完成"
+    },
+    {
+      "word": "computer",
+      "meaning": "计算机"
+    },
+    {
+      "word": "concert",
+      "meaning": "音乐会"
+    },
+    {
+      "word": "concrete",
+      "meaning": "混凝土"
+    },
+    {
+      "word": "cone",
+      "meaning": "圆锥体"
+    },
+    {
+      "word": "connect",
+      "meaning": "连接"
+    },
+    {
+      "word": "continue",
+      "meaning": "继续"
+    },
+    {
+      "word": "cook",
+      "meaning": "厨师"
+    },
+    {
+      "word": "cooked",
+      "meaning": "熟的"
+    },
+    {
+      "word": "cookie",
+      "meaning": "曲奇"
+    },
+    {
+      "word": "cool",
+      "meaning": "凉爽的"
+    },
+    {
+      "word": "copper",
+      "meaning": "铜"
+    },
+    {
+      "word": "copy",
+      "meaning": "复制"
+    },
+    {
+      "word": "corn",
+      "meaning": "玉米"
+    },
+    {
+      "word": "corner",
+      "meaning": "角落"
+    },
+    {
+      "word": "correct",
+      "meaning": "纠正"
+    },
+    {
+      "word": "cost",
+      "meaning": "费用"
+    },
+    {
+      "word": "cottage",
+      "meaning": "村舍"
+    },
+    {
+      "word": "cotton",
+      "meaning": "棉花"
+    },
+    {
+      "word": "couch",
+      "meaning": "长沙发"
+    },
+    {
+      "word": "cough",
+      "meaning": "咳嗽"
+    },
+    {
+      "word": "count",
+      "meaning": "数数"
+    },
+    {
+      "word": "country",
+      "meaning": "国家"
+    },
+    {
+      "word": "couple",
+      "meaning": "一对"
+    },
+    {
+      "word": "courthouse",
+      "meaning": "法院大楼"
+    },
+    {
+      "word": "cousin",
+      "meaning": "堂表兄弟姐妹"
+    },
+    {
+      "word": "cover",
+      "meaning": "封面"
+    },
+    {
+      "word": "cow",
+      "meaning": "奶牛"
+    },
+    {
+      "word": "crab",
+      "meaning": "螃蟹"
+    },
+    {
+      "word": "crack",
+      "meaning": "裂开"
+    },
+    {
+      "word": "cracker",
+      "meaning": "薄脆饼"
+    },
+    {
+      "word": "crane",
+      "meaning": "鹤"
+    },
+    {
+      "word": "crawl",
+      "meaning": "爬行"
+    },
+    {
+      "word": "crayon",
+      "meaning": "蜡笔"
+    },
+    {
+      "word": "cream",
+      "meaning": "奶油"
+    },
+    {
+      "word": "create",
+      "meaning": "创作"
+    },
+    {
+      "word": "creative",
+      "meaning": "有创造力的"
+    },
+    {
+      "word": "creep",
+      "meaning": "悄悄移动"
+    },
+    {
+      "word": "cricket",
+      "meaning": "蟋蟀"
+    },
+    {
+      "word": "crocodile",
+      "meaning": "鳄鱼"
+    },
+    {
+      "word": "crooked",
+      "meaning": "歪的"
+    },
+    {
+      "word": "cross",
+      "meaning": "穿过"
+    },
+    {
+      "word": "crossing",
+      "meaning": "人行横道"
+    },
+    {
+      "word": "crow",
+      "meaning": "乌鸦"
+    },
+    {
+      "word": "crowd",
+      "meaning": "人群"
+    },
+    {
+      "word": "crumb",
+      "meaning": "碎屑"
+    },
+    {
+      "word": "crunchy",
+      "meaning": "松脆的"
+    },
+    {
+      "word": "cry",
+      "meaning": "哭泣"
+    },
+    {
+      "word": "crystal",
+      "meaning": "水晶"
+    },
+    {
+      "word": "cube",
+      "meaning": "立方体"
+    },
+    {
+      "word": "cucumber",
+      "meaning": "黄瓜"
+    },
+    {
+      "word": "cup",
+      "meaning": "杯子"
+    },
+    {
+      "word": "cupboard",
+      "meaning": "橱柜"
+    },
+    {
+      "word": "curious",
+      "meaning": "好奇的"
+    },
+    {
+      "word": "current",
+      "meaning": "水流"
+    },
+    {
+      "word": "curtain",
+      "meaning": "窗帘"
+    },
+    {
+      "word": "curved",
+      "meaning": "弯曲的"
+    },
+    {
+      "word": "cut",
+      "meaning": "切"
+    },
+    {
+      "word": "cute",
+      "meaning": "可爱的"
+    },
+    {
+      "word": "cycling",
+      "meaning": "骑行"
+    },
+    {
+      "word": "daily",
+      "meaning": "每天"
+    },
+    {
+      "word": "daisy",
+      "meaning": "雏菊"
+    },
+    {
+      "word": "damp",
+      "meaning": "潮湿的"
+    },
+    {
+      "word": "dance",
+      "meaning": "跳舞"
+    },
+    {
+      "word": "dancer",
+      "meaning": "舞者"
+    },
+    {
+      "word": "danger",
+      "meaning": "危险"
+    },
+    {
+      "word": "dangerous",
+      "meaning": "危险的"
+    },
+    {
+      "word": "dark",
+      "meaning": "黑暗"
+    },
+    {
+      "word": "data",
+      "meaning": "数据"
+    },
+    {
+      "word": "date",
+      "meaning": "日期"
+    },
+    {
+      "word": "daughter",
+      "meaning": "女儿"
+    },
+    {
+      "word": "dawn",
+      "meaning": "黎明"
+    },
+    {
+      "word": "day",
+      "meaning": "一天"
+    },
+    {
+      "word": "decade",
+      "meaning": "十年"
+    },
+    {
+      "word": "decide",
+      "meaning": "决定"
+    },
+    {
+      "word": "deep",
+      "meaning": "深的"
+    },
+    {
+      "word": "deer",
+      "meaning": "鹿"
+    },
+    {
+      "word": "delay",
+      "meaning": "推迟"
+    },
+    {
+      "word": "delete",
+      "meaning": "删除"
+    },
+    {
+      "word": "delicious",
+      "meaning": "可口的"
+    },
+    {
+      "word": "deliver",
+      "meaning": "递送"
+    },
+    {
+      "word": "dentist",
+      "meaning": "牙医"
+    },
+    {
+      "word": "describe",
+      "meaning": "描述"
+    },
+    {
+      "word": "desert",
+      "meaning": "沙漠"
+    },
+    {
+      "word": "design",
+      "meaning": "设计"
+    },
+    {
+      "word": "desk",
+      "meaning": "书桌"
+    },
+    {
+      "word": "dessert",
+      "meaning": "甜点"
+    },
+    {
+      "word": "destination",
+      "meaning": "目的地"
+    },
+    {
+      "word": "dew",
+      "meaning": "露水"
+    },
+    {
+      "word": "diamond",
+      "meaning": "菱形"
+    },
+    {
+      "word": "dictionary",
+      "meaning": "词典"
+    },
+    {
+      "word": "diesel",
+      "meaning": "柴油"
+    },
+    {
+      "word": "different",
+      "meaning": "不同的"
+    },
+    {
+      "word": "difficult",
+      "meaning": "困难的"
+    },
+    {
+      "word": "dig",
+      "meaning": "挖"
+    },
+    {
+      "word": "digit",
+      "meaning": "数位"
+    },
+    {
+      "word": "digital",
+      "meaning": "数字的"
+    },
+    {
+      "word": "dim",
+      "meaning": "昏暗的"
+    },
+    {
+      "word": "dinner",
+      "meaning": "晚餐"
+    },
+    {
+      "word": "dinosaur",
+      "meaning": "恐龙"
+    },
+    {
+      "word": "direction",
+      "meaning": "方向"
+    },
+    {
+      "word": "dirt",
+      "meaning": "泥土"
+    },
+    {
+      "word": "dirty",
+      "meaning": "脏的"
+    },
+    {
+      "word": "discount",
+      "meaning": "折扣"
+    },
+    {
+      "word": "discover",
+      "meaning": "发现"
+    },
+    {
+      "word": "discuss",
+      "meaning": "讨论"
+    },
+    {
+      "word": "dish",
+      "meaning": "菜肴"
+    },
+    {
+      "word": "distance",
+      "meaning": "距离"
+    },
+    {
+      "word": "dive",
+      "meaning": "潜水"
+    },
+    {
+      "word": "divide",
+      "meaning": "除"
+    },
+    {
+      "word": "diving",
+      "meaning": "跳水"
+    },
+    {
+      "word": "dock",
+      "meaning": "码头"
+    },
+    {
+      "word": "doctor",
+      "meaning": "医生"
+    },
+    {
+      "word": "dog",
+      "meaning": "狗"
+    },
+    {
+      "word": "doll",
+      "meaning": "玩偶"
+    },
+    {
+      "word": "dolphin",
+      "meaning": "海豚"
+    },
+    {
+      "word": "donkey",
+      "meaning": "驴"
+    },
+    {
+      "word": "door",
+      "meaning": "门"
+    },
+    {
+      "word": "dot",
+      "meaning": "小点"
+    },
+    {
+      "word": "double",
+      "meaning": "双倍的"
+    },
+    {
+      "word": "doubt",
+      "meaning": "怀疑"
+    },
+    {
+      "word": "doughnut",
+      "meaning": "甜甜圈"
+    },
+    {
+      "word": "download",
+      "meaning": "下载"
+    },
+    {
+      "word": "downstairs",
+      "meaning": "在楼下"
+    },
+    {
+      "word": "downtown",
+      "meaning": "市中心"
+    },
+    {
+      "word": "drag",
+      "meaning": "拖拽"
+    },
+    {
+      "word": "dragonfly",
+      "meaning": "蜻蜓"
+    },
+    {
+      "word": "drama",
+      "meaning": "戏剧"
+    },
+    {
+      "word": "draw",
+      "meaning": "画"
+    },
+    {
+      "word": "drawer",
+      "meaning": "抽屉"
+    },
+    {
+      "word": "drawing",
+      "meaning": "图画"
+    },
+    {
+      "word": "dream",
+      "meaning": "做梦"
+    },
+    {
+      "word": "dress",
+      "meaning": "连衣裙"
+    },
+    {
+      "word": "drill",
+      "meaning": "钻"
+    },
+    {
+      "word": "drink",
+      "meaning": "饮料"
+    },
+    {
+      "word": "driver",
+      "meaning": "司机"
+    },
+    {
+      "word": "drop",
+      "meaning": "落下"
+    },
+    {
+      "word": "drought",
+      "meaning": "干旱"
+    },
+    {
+      "word": "drum",
+      "meaning": "鼓"
+    },
+    {
+      "word": "dry",
+      "meaning": "干燥的"
+    },
+    {
+      "word": "duck",
+      "meaning": "鸭子"
+    },
+    {
+      "word": "dumpling",
+      "meaning": "饺子"
+    },
+    {
+      "word": "during",
+      "meaning": "在……期间"
+    },
+    {
+      "word": "dusk",
+      "meaning": "黄昏"
+    },
+    {
+      "word": "dust",
+      "meaning": "灰尘"
+    },
+    {
+      "word": "each",
+      "meaning": "每个"
+    },
+    {
+      "word": "eager",
+      "meaning": "渴望的"
+    },
+    {
+      "word": "eagle",
+      "meaning": "鹰"
+    },
+    {
+      "word": "ear",
+      "meaning": "耳朵"
+    },
+    {
+      "word": "early",
+      "meaning": "早的"
+    },
+    {
+      "word": "earth",
+      "meaning": "地球"
+    },
+    {
+      "word": "earthquake",
+      "meaning": "地震"
+    },
+    {
+      "word": "east",
+      "meaning": "东"
+    },
+    {
+      "word": "eastern",
+      "meaning": "东方的"
+    },
+    {
+      "word": "easy",
+      "meaning": "容易的"
+    },
+    {
+      "word": "eat",
+      "meaning": "吃"
+    },
+    {
+      "word": "edge",
+      "meaning": "边缘"
+    },
+    {
+      "word": "egg",
+      "meaning": "鸡蛋"
+    },
+    {
+      "word": "eight",
+      "meaning": "八"
+    },
+    {
+      "word": "eighteen",
+      "meaning": "十八"
+    },
+    {
+      "word": "eighth",
+      "meaning": "第八"
+    },
+    {
+      "word": "eighty",
+      "meaning": "八十"
+    },
+    {
+      "word": "either",
+      "meaning": "两者中的任一个"
+    },
+    {
+      "word": "elbow",
+      "meaning": "手肘"
+    },
+    {
+      "word": "electric",
+      "meaning": "电动的"
+    },
+    {
+      "word": "electricity",
+      "meaning": "电"
+    },
+    {
+      "word": "elephant",
+      "meaning": "大象"
+    },
+    {
+      "word": "elevator",
+      "meaning": "电梯"
+    },
+    {
+      "word": "eleven",
+      "meaning": "十一"
+    },
+    {
+      "word": "elk",
+      "meaning": "马鹿"
+    },
+    {
+      "word": "email",
+      "meaning": "电子邮件"
+    },
+    {
+      "word": "embassy",
+      "meaning": "大使馆"
+    },
+    {
+      "word": "emergency",
+      "meaning": "紧急情况"
+    },
+    {
+      "word": "empty",
+      "meaning": "空的"
+    },
+    {
+      "word": "end",
+      "meaning": "结束"
+    },
+    {
+      "word": "energy",
+      "meaning": "能量"
+    },
+    {
+      "word": "engine",
+      "meaning": "引擎"
+    },
+    {
+      "word": "engineer",
+      "meaning": "工程师"
+    },
+    {
+      "word": "enjoy",
+      "meaning": "享受"
+    },
+    {
+      "word": "enormous",
+      "meaning": "庞大的"
+    },
+    {
+      "word": "enough",
+      "meaning": "足够"
+    },
+    {
+      "word": "enter",
+      "meaning": "进入"
+    },
+    {
+      "word": "entrance",
+      "meaning": "入口"
+    },
+    {
+      "word": "envelope",
+      "meaning": "信封"
+    },
+    {
+      "word": "equal",
+      "meaning": "相等的"
+    },
+    {
+      "word": "eraser",
+      "meaning": "橡皮"
+    },
+    {
+      "word": "escape",
+      "meaning": "逃脱"
+    },
+    {
+      "word": "especially",
+      "meaning": "尤其"
+    },
+    {
+      "word": "essay",
+      "meaning": "短文"
+    },
+    {
+      "word": "even",
+      "meaning": "均匀的"
+    },
+    {
+      "word": "evening",
+      "meaning": "傍晚"
+    },
+    {
+      "word": "ever",
+      "meaning": "曾经"
+    },
+    {
+      "word": "every",
+      "meaning": "每一个"
+    },
+    {
+      "word": "everywhere",
+      "meaning": "到处"
+    },
+    {
+      "word": "exact",
+      "meaning": "准确的"
+    },
+    {
+      "word": "exactly",
+      "meaning": "恰好"
+    },
+    {
+      "word": "exam",
+      "meaning": "考试"
+    },
+    {
+      "word": "example",
+      "meaning": "例子"
+    },
+    {
+      "word": "except",
+      "meaning": "除了"
+    },
+    {
+      "word": "excited",
+      "meaning": "兴奋的"
+    },
+    {
+      "word": "exercise",
+      "meaning": "锻炼"
+    },
+    {
+      "word": "exit",
+      "meaning": "出口"
+    },
+    {
+      "word": "expensive",
+      "meaning": "昂贵的"
+    },
+    {
+      "word": "explain",
+      "meaning": "解释"
+    },
+    {
+      "word": "explore",
+      "meaning": "探索"
+    },
+    {
+      "word": "extra",
+      "meaning": "额外的"
+    },
+    {
+      "word": "eye",
+      "meaning": "眼睛"
+    },
+    {
+      "word": "eyebrow",
+      "meaning": "眉毛"
+    },
+    {
+      "word": "eyelid",
+      "meaning": "眼皮"
+    },
+    {
+      "word": "face",
+      "meaning": "脸"
+    },
+    {
+      "word": "factory",
+      "meaning": "工厂"
+    },
+    {
+      "word": "fail",
+      "meaning": "失败"
+    },
+    {
+      "word": "fair",
+      "meaning": "公平的"
+    },
+    {
+      "word": "fake",
+      "meaning": "假的"
+    },
+    {
+      "word": "fall",
+      "meaning": "落下"
+    },
+    {
+      "word": "false",
+      "meaning": "错误的"
+    },
+    {
+      "word": "familiar",
+      "meaning": "熟悉的"
+    },
+    {
+      "word": "family",
+      "meaning": "家庭"
+    },
+    {
+      "word": "famous",
+      "meaning": "著名的"
+    },
+    {
+      "word": "fan",
+      "meaning": "风扇"
+    },
+    {
+      "word": "fancy",
+      "meaning": "花哨的"
+    },
+    {
+      "word": "far",
+      "meaning": "远的"
+    },
+    {
+      "word": "fare",
+      "meaning": "车费"
+    },
+    {
+      "word": "farm",
+      "meaning": "农场"
+    },
+    {
+      "word": "farmer",
+      "meaning": "农民"
+    },
+    {
+      "word": "fast",
+      "meaning": "迅速的"
+    },
+    {
+      "word": "fasten",
+      "meaning": "扣紧"
+    },
+    {
+      "word": "father",
+      "meaning": "爸爸"
+    },
+    {
+      "word": "favorite",
+      "meaning": "最喜欢的"
+    },
+    {
+      "word": "feast",
+      "meaning": "盛宴"
+    },
+    {
+      "word": "feather",
+      "meaning": "羽毛"
+    },
+    {
+      "word": "feed",
+      "meaning": "喂"
+    },
+    {
+      "word": "feel",
+      "meaning": "感觉"
+    },
+    {
+      "word": "feet",
+      "meaning": "双脚"
+    },
+    {
+      "word": "fence",
+      "meaning": "栅栏"
+    },
+    {
+      "word": "fern",
+      "meaning": "蕨"
+    },
+    {
+      "word": "ferry",
+      "meaning": "渡轮"
+    },
+    {
+      "word": "festival",
+      "meaning": "节日"
+    },
+    {
+      "word": "fetch",
+      "meaning": "取回"
+    },
+    {
+      "word": "fever",
+      "meaning": "发烧"
+    },
+    {
+      "word": "few",
+      "meaning": "少数"
+    },
+    {
+      "word": "field",
+      "meaning": "田野"
+    },
+    {
+      "word": "fifteen",
+      "meaning": "十五"
+    },
+    {
+      "word": "fifth",
+      "meaning": "第五"
+    },
+    {
+      "word": "fifty",
+      "meaning": "五十"
+    },
+    {
+      "word": "fig",
+      "meaning": "无花果"
+    },
+    {
+      "word": "file",
+      "meaning": "文件"
+    },
+    {
+      "word": "fill",
+      "meaning": "装满"
+    },
+    {
+      "word": "film",
+      "meaning": "电影"
+    },
+    {
+      "word": "fin",
+      "meaning": "鳍"
+    },
+    {
+      "word": "finally",
+      "meaning": "最后"
+    },
+    {
+      "word": "find",
+      "meaning": "找到"
+    },
+    {
+      "word": "finger",
+      "meaning": "手指"
+    },
+    {
+      "word": "finish",
+      "meaning": "完成"
+    },
+    {
+      "word": "firefighter",
+      "meaning": "消防员"
+    },
+    {
+      "word": "fireplace",
+      "meaning": "壁炉"
+    },
+    {
+      "word": "firm",
+      "meaning": "牢固的"
+    },
+    {
+      "word": "first",
+      "meaning": "第一"
+    },
+    {
+      "word": "fish",
+      "meaning": "鱼"
+    },
+    {
+      "word": "fishing",
+      "meaning": "钓鱼"
+    },
+    {
+      "word": "fit",
+      "meaning": "合适"
+    },
+    {
+      "word": "five",
+      "meaning": "五"
+    },
+    {
+      "word": "fix",
+      "meaning": "修理"
+    },
+    {
+      "word": "flamingo",
+      "meaning": "火烈鸟"
+    },
+    {
+      "word": "flashlight",
+      "meaning": "手电筒"
+    },
+    {
+      "word": "flat",
+      "meaning": "平的"
+    },
+    {
+      "word": "flavor",
+      "meaning": "味道"
+    },
+    {
+      "word": "flight",
+      "meaning": "航班"
+    },
+    {
+      "word": "float",
+      "meaning": "漂浮"
+    },
+    {
+      "word": "flock",
+      "meaning": "鸟群"
+    },
+    {
+      "word": "flood",
+      "meaning": "洪水"
+    },
+    {
+      "word": "floor",
+      "meaning": "地板"
+    },
+    {
+      "word": "flour",
+      "meaning": "面粉"
+    },
+    {
+      "word": "flower",
+      "meaning": "花"
+    },
+    {
+      "word": "flute",
+      "meaning": "长笛"
+    },
+    {
+      "word": "fly",
+      "meaning": "飞；苍蝇"
+    },
+    {
+      "word": "fog",
+      "meaning": "雾"
+    },
+    {
+      "word": "foggy",
+      "meaning": "有雾的"
+    },
+    {
+      "word": "foil",
+      "meaning": "箔片"
+    },
+    {
+      "word": "fold",
+      "meaning": "折叠"
+    },
+    {
+      "word": "folder",
+      "meaning": "文件夹"
+    },
+    {
+      "word": "follow",
+      "meaning": "跟随"
+    },
+    {
+      "word": "food",
+      "meaning": "食物"
+    },
+    {
+      "word": "foot",
+      "meaning": "脚"
+    },
+    {
+      "word": "football",
+      "meaning": "足球（美式用法也指橄榄球）"
+    },
+    {
+      "word": "foreign",
+      "meaning": "外国的"
+    },
+    {
+      "word": "forest",
+      "meaning": "森林"
+    },
+    {
+      "word": "forget",
+      "meaning": "忘记"
+    },
+    {
+      "word": "fork",
+      "meaning": "餐叉"
+    },
+    {
+      "word": "forty",
+      "meaning": "四十"
+    },
+    {
+      "word": "forward",
+      "meaning": "向前"
+    },
+    {
+      "word": "fountain",
+      "meaning": "喷泉"
+    },
+    {
+      "word": "four",
+      "meaning": "四"
+    },
+    {
+      "word": "fourteen",
+      "meaning": "十四"
+    },
+    {
+      "word": "fourth",
+      "meaning": "第四"
+    },
+    {
+      "word": "fox",
+      "meaning": "狐狸"
+    },
+    {
+      "word": "frame",
+      "meaning": "边框"
+    },
+    {
+      "word": "free",
+      "meaning": "免费的"
+    },
+    {
+      "word": "freeze",
+      "meaning": "冻结"
+    },
+    {
+      "word": "freezer",
+      "meaning": "冷冻柜"
+    },
+    {
+      "word": "fresh",
+      "meaning": "新鲜的"
+    },
+    {
+      "word": "fridge",
+      "meaning": "冰箱"
+    },
+    {
+      "word": "friend",
+      "meaning": "朋友"
+    },
+    {
+      "word": "friendly",
+      "meaning": "友好的"
+    },
+    {
+      "word": "frog",
+      "meaning": "青蛙"
+    },
+    {
+      "word": "from",
+      "meaning": "来自"
+    },
+    {
+      "word": "frost",
+      "meaning": "霜"
+    },
+    {
+      "word": "frown",
+      "meaning": "皱眉"
+    },
+    {
+      "word": "frozen",
+      "meaning": "冰冻的"
+    },
+    {
+      "word": "fruit",
+      "meaning": "水果"
+    },
+    {
+      "word": "fry",
+      "meaning": "煎炸"
+    },
+    {
+      "word": "fuel",
+      "meaning": "燃料"
+    },
+    {
+      "word": "full",
+      "meaning": "满的"
+    },
+    {
+      "word": "funny",
+      "meaning": "有趣的"
+    },
+    {
+      "word": "fur",
+      "meaning": "皮毛"
+    },
+    {
+      "word": "future",
+      "meaning": "未来"
+    },
+    {
+      "word": "gallery",
+      "meaning": "美术馆"
+    },
+    {
+      "word": "game",
+      "meaning": "游戏"
+    },
+    {
+      "word": "garage",
+      "meaning": "车库"
+    },
+    {
+      "word": "garden",
+      "meaning": "花园"
+    },
+    {
+      "word": "gardener",
+      "meaning": "园丁"
+    },
+    {
+      "word": "garlic",
+      "meaning": "蒜"
+    },
+    {
+      "word": "gas",
+      "meaning": "气体"
+    },
+    {
+      "word": "gate",
+      "meaning": "大门"
+    },
+    {
+      "word": "gather",
+      "meaning": "聚集"
+    },
+    {
+      "word": "gear",
+      "meaning": "齿轮"
+    },
+    {
+      "word": "generous",
+      "meaning": "慷慨的"
+    },
+    {
+      "word": "gentle",
+      "meaning": "温和的"
+    },
+    {
+      "word": "gentleman",
+      "meaning": "先生"
+    },
+    {
+      "word": "geography",
+      "meaning": "地理"
+    },
+    {
+      "word": "giant",
+      "meaning": "巨大的"
+    },
+    {
+      "word": "gift",
+      "meaning": "礼物"
+    },
+    {
+      "word": "ginger",
+      "meaning": "姜"
+    },
+    {
+      "word": "giraffe",
+      "meaning": "长颈鹿"
+    },
+    {
+      "word": "girl",
+      "meaning": "女孩"
+    },
+    {
+      "word": "give",
+      "meaning": "给"
+    },
+    {
+      "word": "glad",
+      "meaning": "高兴的"
+    },
+    {
+      "word": "glance",
+      "meaning": "瞥一眼"
+    },
+    {
+      "word": "glass",
+      "meaning": "玻璃杯"
+    },
+    {
+      "word": "glasses",
+      "meaning": "眼镜"
+    },
+    {
+      "word": "glove",
+      "meaning": "手套"
+    },
+    {
+      "word": "glue",
+      "meaning": "胶水"
+    },
+    {
+      "word": "go",
+      "meaning": "去"
+    },
+    {
+      "word": "goal",
+      "meaning": "球门"
+    },
+    {
+      "word": "goat",
+      "meaning": "山羊"
+    },
+    {
+      "word": "gold",
+      "meaning": "金"
+    },
+    {
+      "word": "golden",
+      "meaning": "金色的"
+    },
+    {
+      "word": "golf",
+      "meaning": "高尔夫球"
+    },
+    {
+      "word": "goose",
+      "meaning": "鹅"
+    },
+    {
+      "word": "gorilla",
+      "meaning": "大猩猩"
+    },
+    {
+      "word": "grab",
+      "meaning": "抓住"
+    },
+    {
+      "word": "grade",
+      "meaning": "年级"
+    },
+    {
+      "word": "grain",
+      "meaning": "谷粒"
+    },
+    {
+      "word": "gram",
+      "meaning": "克"
+    },
+    {
+      "word": "grandfather",
+      "meaning": "祖父"
+    },
+    {
+      "word": "grandma",
+      "meaning": "奶奶"
+    },
+    {
+      "word": "grandmother",
+      "meaning": "祖母"
+    },
+    {
+      "word": "grandpa",
+      "meaning": "爷爷"
+    },
+    {
+      "word": "grape",
+      "meaning": "葡萄"
+    },
+    {
+      "word": "graph",
+      "meaning": "曲线图"
+    },
+    {
+      "word": "grass",
+      "meaning": "草"
+    },
+    {
+      "word": "grasshopper",
+      "meaning": "蚱蜢"
+    },
+    {
+      "word": "gray",
+      "meaning": "灰色"
+    },
+    {
+      "word": "green",
+      "meaning": "绿色"
+    },
+    {
+      "word": "greet",
+      "meaning": "问候"
+    },
+    {
+      "word": "grill",
+      "meaning": "炙烤"
+    },
+    {
+      "word": "grin",
+      "meaning": "咧嘴笑"
+    },
+    {
+      "word": "grip",
+      "meaning": "握紧"
+    },
+    {
+      "word": "group",
+      "meaning": "小组"
+    },
+    {
+      "word": "grow",
+      "meaning": "生长"
+    },
+    {
+      "word": "guard",
+      "meaning": "守卫"
+    },
+    {
+      "word": "guess",
+      "meaning": "猜"
+    },
+    {
+      "word": "guest",
+      "meaning": "客人"
+    },
+    {
+      "word": "guide",
+      "meaning": "向导"
+    },
+    {
+      "word": "guitar",
+      "meaning": "吉他"
+    },
+    {
+      "word": "gull",
+      "meaning": "海鸥"
+    },
+    {
+      "word": "gym",
+      "meaning": "体育馆"
+    },
+    {
+      "word": "habit",
+      "meaning": "习惯"
+    },
+    {
+      "word": "hail",
+      "meaning": "冰雹"
+    },
+    {
+      "word": "hair",
+      "meaning": "头发"
+    },
+    {
+      "word": "half",
+      "meaning": "一半"
+    },
+    {
+      "word": "hall",
+      "meaning": "大厅"
+    },
+    {
+      "word": "hallway",
+      "meaning": "走廊"
+    },
+    {
+      "word": "ham",
+      "meaning": "火腿"
+    },
+    {
+      "word": "hamburger",
+      "meaning": "汉堡包"
+    },
+    {
+      "word": "hammer",
+      "meaning": "锤子"
+    },
+    {
+      "word": "hamster",
+      "meaning": "仓鼠"
+    },
+    {
+      "word": "hand",
+      "meaning": "手"
+    },
+    {
+      "word": "handbag",
+      "meaning": "手提包"
+    },
+    {
+      "word": "handle",
+      "meaning": "把手"
+    },
+    {
+      "word": "handsome",
+      "meaning": "英俊的"
+    },
+    {
+      "word": "hang",
+      "meaning": "悬挂"
+    },
+    {
+      "word": "happily",
+      "meaning": "高兴地"
+    },
+    {
+      "word": "happy",
+      "meaning": "高兴的"
+    },
+    {
+      "word": "harbor",
+      "meaning": "港湾"
+    },
+    {
+      "word": "hard",
+      "meaning": "坚硬的"
+    },
+    {
+      "word": "harp",
+      "meaning": "竖琴"
+    },
+    {
+      "word": "hat",
+      "meaning": "有帽檐的帽子"
+    },
+    {
+      "word": "hate",
+      "meaning": "讨厌"
+    },
+    {
+      "word": "hawk",
+      "meaning": "隼"
+    },
+    {
+      "word": "hay",
+      "meaning": "干草"
+    },
+    {
+      "word": "head",
+      "meaning": "头"
+    },
+    {
+      "word": "headache",
+      "meaning": "头痛"
+    },
+    {
+      "word": "headlight",
+      "meaning": "前灯"
+    },
+    {
+      "word": "heal",
+      "meaning": "愈合"
+    },
+    {
+      "word": "health",
+      "meaning": "健康"
+    },
+    {
+      "word": "healthy",
+      "meaning": "健康的"
+    },
+    {
+      "word": "hear",
+      "meaning": "听见"
+    },
+    {
+      "word": "heart",
+      "meaning": "心脏"
+    },
+    {
+      "word": "heat",
+      "meaning": "加热"
+    },
+    {
+      "word": "heater",
+      "meaning": "取暖器"
+    },
+    {
+      "word": "heavy",
+      "meaning": "重的"
+    },
+    {
+      "word": "hedgehog",
+      "meaning": "刺猬"
+    },
+    {
+      "word": "heel",
+      "meaning": "脚跟"
+    },
+    {
+      "word": "height",
+      "meaning": "高度"
+    },
+    {
+      "word": "helicopter",
+      "meaning": "直升机"
+    },
+    {
+      "word": "helmet",
+      "meaning": "头盔"
+    },
+    {
+      "word": "help",
+      "meaning": "帮助"
+    },
+    {
+      "word": "helper",
+      "meaning": "帮手"
+    },
+    {
+      "word": "helpful",
+      "meaning": "乐于助人的"
+    },
+    {
+      "word": "hen",
+      "meaning": "母鸡"
+    },
+    {
+      "word": "herd",
+      "meaning": "兽群"
+    },
+    {
+      "word": "here",
+      "meaning": "这里"
+    },
+    {
+      "word": "hero",
+      "meaning": "英雄"
+    },
+    {
+      "word": "hide",
+      "meaning": "躲藏"
+    },
+    {
+      "word": "high",
+      "meaning": "高的"
+    },
+    {
+      "word": "highway",
+      "meaning": "公路"
+    },
+    {
+      "word": "hike",
+      "meaning": "徒步旅行"
+    },
+    {
+      "word": "hiking",
+      "meaning": "徒步旅行"
+    },
+    {
+      "word": "hill",
+      "meaning": "小山"
+    },
+    {
+      "word": "hip",
+      "meaning": "臀部"
+    },
+    {
+      "word": "hippo",
+      "meaning": "河马"
+    },
+    {
+      "word": "history",
+      "meaning": "历史"
+    },
+    {
+      "word": "hit",
+      "meaning": "击打"
+    },
+    {
+      "word": "hive",
+      "meaning": "蜂巢"
+    },
+    {
+      "word": "hockey",
+      "meaning": "曲棍球"
+    },
+    {
+      "word": "hoe",
+      "meaning": "锄头"
+    },
+    {
+      "word": "hold",
+      "meaning": "拿住"
+    },
+    {
+      "word": "holiday",
+      "meaning": "假日"
+    },
+    {
+      "word": "hollow",
+      "meaning": "中空的"
+    },
+    {
+      "word": "home",
+      "meaning": "家"
+    },
+    {
+      "word": "homework",
+      "meaning": "家庭作业"
+    },
+    {
+      "word": "honest",
+      "meaning": "诚实的"
+    },
+    {
+      "word": "honey",
+      "meaning": "蜂蜜"
+    },
+    {
+      "word": "hood",
+      "meaning": "兜帽"
+    },
+    {
+      "word": "hoof",
+      "meaning": "蹄"
+    },
+    {
+      "word": "hook",
+      "meaning": "钩子"
+    },
+    {
+      "word": "hop",
+      "meaning": "单脚跳"
+    },
+    {
+      "word": "hope",
+      "meaning": "希望"
+    },
+    {
+      "word": "horn",
+      "meaning": "角"
+    },
+    {
+      "word": "horse",
+      "meaning": "马"
+    },
+    {
+      "word": "hospital",
+      "meaning": "医院"
+    },
+    {
+      "word": "host",
+      "meaning": "主人"
+    },
+    {
+      "word": "hot",
+      "meaning": "热的"
+    },
+    {
+      "word": "hotel",
+      "meaning": "旅馆"
+    },
+    {
+      "word": "hour",
+      "meaning": "小时"
+    },
+    {
+      "word": "house",
+      "meaning": "房子"
+    },
+    {
+      "word": "how",
+      "meaning": "怎样"
+    },
+    {
+      "word": "however",
+      "meaning": "然而"
+    },
+    {
+      "word": "hug",
+      "meaning": "拥抱"
+    },
+    {
+      "word": "huge",
+      "meaning": "巨大的"
+    },
+    {
+      "word": "hundred",
+      "meaning": "一百"
+    },
+    {
+      "word": "hungry",
+      "meaning": "饥饿的"
+    },
+    {
+      "word": "hunt",
+      "meaning": "捕猎"
+    },
+    {
+      "word": "hurricane",
+      "meaning": "飓风"
+    },
+    {
+      "word": "hurry",
+      "meaning": "赶快"
+    },
+    {
+      "word": "hurt",
+      "meaning": "受伤"
+    },
+    {
+      "word": "husband",
+      "meaning": "丈夫"
+    },
+    {
+      "word": "ice",
+      "meaning": "冰"
+    },
+    {
+      "word": "icon",
+      "meaning": "图标"
+    },
+    {
+      "word": "icy",
+      "meaning": "结冰的"
+    },
+    {
+      "word": "idea",
+      "meaning": "想法"
+    },
+    {
+      "word": "ill",
+      "meaning": "患病的"
+    },
+    {
+      "word": "imagine",
+      "meaning": "想象"
+    },
+    {
+      "word": "important",
+      "meaning": "重要的"
+    },
+    {
+      "word": "impossible",
+      "meaning": "不可能的"
+    },
+    {
+      "word": "improve",
+      "meaning": "改善"
+    },
+    {
+      "word": "inch",
+      "meaning": "英寸"
+    },
+    {
+      "word": "ingredient",
+      "meaning": "配料"
+    },
+    {
+      "word": "injure",
+      "meaning": "弄伤"
+    },
+    {
+      "word": "ink",
+      "meaning": "墨水"
+    },
+    {
+      "word": "insect",
+      "meaning": "昆虫"
+    },
+    {
+      "word": "inside",
+      "meaning": "在里面"
+    },
+    {
+      "word": "instead",
+      "meaning": "代替"
+    },
+    {
+      "word": "instrument",
+      "meaning": "乐器"
+    },
+    {
+      "word": "internet",
+      "meaning": "互联网"
+    },
+    {
+      "word": "into",
+      "meaning": "进入"
+    },
+    {
+      "word": "invent",
+      "meaning": "发明"
+    },
+    {
+      "word": "inventor",
+      "meaning": "发明家"
+    },
+    {
+      "word": "invite",
+      "meaning": "邀请"
+    },
+    {
+      "word": "iron",
+      "meaning": "熨斗"
+    },
+    {
+      "word": "island",
+      "meaning": "岛屿"
+    },
+    {
+      "word": "itch",
+      "meaning": "发痒"
+    },
+    {
+      "word": "jacket",
+      "meaning": "夹克"
+    },
+    {
+      "word": "jam",
+      "meaning": "果酱"
+    },
+    {
+      "word": "jar",
+      "meaning": "罐子"
+    },
+    {
+      "word": "jaw",
+      "meaning": "下颌"
+    },
+    {
+      "word": "jeans",
+      "meaning": "牛仔裤"
+    },
+    {
+      "word": "jelly",
+      "meaning": "果冻"
+    },
+    {
+      "word": "jellyfish",
+      "meaning": "水母"
+    },
+    {
+      "word": "jet",
+      "meaning": "喷气式飞机"
+    },
+    {
+      "word": "jog",
+      "meaning": "慢跑"
+    },
+    {
+      "word": "jogging",
+      "meaning": "慢跑"
+    },
+    {
+      "word": "join",
+      "meaning": "加入"
+    },
+    {
+      "word": "joke",
+      "meaning": "笑话"
+    },
+    {
+      "word": "journey",
+      "meaning": "旅程"
+    },
+    {
+      "word": "judge",
+      "meaning": "法官"
+    },
+    {
+      "word": "jug",
+      "meaning": "水壶"
+    },
+    {
+      "word": "juice",
+      "meaning": "果汁"
+    },
+    {
+      "word": "juicy",
+      "meaning": "多汁的"
+    },
+    {
+      "word": "jump",
+      "meaning": "跳"
+    },
+    {
+      "word": "jungle",
+      "meaning": "丛林"
+    },
+    {
+      "word": "kangaroo",
+      "meaning": "袋鼠"
+    },
+    {
+      "word": "kayak",
+      "meaning": "皮划艇"
+    },
+    {
+      "word": "keep",
+      "meaning": "保留"
+    },
+    {
+      "word": "kettle",
+      "meaning": "烧水壶"
+    },
+    {
+      "word": "key",
+      "meaning": "钥匙"
+    },
+    {
+      "word": "keyboard",
+      "meaning": "键盘"
+    },
+    {
+      "word": "kick",
+      "meaning": "踢"
+    },
+    {
+      "word": "kid",
+      "meaning": "小孩"
+    },
+    {
+      "word": "kilometer",
+      "meaning": "千米"
+    },
+    {
+      "word": "kind",
+      "meaning": "善良的"
+    },
+    {
+      "word": "kindergarten",
+      "meaning": "幼儿园"
+    },
+    {
+      "word": "kiss",
+      "meaning": "亲吻"
+    },
+    {
+      "word": "kitchen",
+      "meaning": "厨房"
+    },
+    {
+      "word": "kite",
+      "meaning": "风筝"
+    },
+    {
+      "word": "kitten",
+      "meaning": "小猫"
+    },
+    {
+      "word": "kiwi",
+      "meaning": "猕猴桃"
+    },
+    {
+      "word": "knead",
+      "meaning": "揉捏"
+    },
+    {
+      "word": "knee",
+      "meaning": "膝盖"
+    },
+    {
+      "word": "kneel",
+      "meaning": "跪下"
+    },
+    {
+      "word": "knife",
+      "meaning": "刀"
+    },
+    {
+      "word": "knot",
+      "meaning": "绳结"
+    },
+    {
+      "word": "know",
+      "meaning": "知道"
+    },
+    {
+      "word": "koala",
+      "meaning": "考拉"
+    },
+    {
+      "word": "laboratory",
+      "meaning": "实验室"
+    },
+    {
+      "word": "ladder",
+      "meaning": "梯子"
+    },
+    {
+      "word": "lady",
+      "meaning": "女士"
+    },
+    {
+      "word": "ladybug",
+      "meaning": "瓢虫"
+    },
+    {
+      "word": "lake",
+      "meaning": "湖"
+    },
+    {
+      "word": "lamb",
+      "meaning": "羔羊"
+    },
+    {
+      "word": "lamp",
+      "meaning": "灯"
+    },
+    {
+      "word": "lane",
+      "meaning": "小路"
+    },
+    {
+      "word": "language",
+      "meaning": "语言"
+    },
+    {
+      "word": "laptop",
+      "meaning": "笔记本电脑"
+    },
+    {
+      "word": "large",
+      "meaning": "大的"
+    },
+    {
+      "word": "last",
+      "meaning": "最后的"
+    },
+    {
+      "word": "late",
+      "meaning": "迟的"
+    },
+    {
+      "word": "lately",
+      "meaning": "最近"
+    },
+    {
+      "word": "later",
+      "meaning": "稍后"
+    },
+    {
+      "word": "laugh",
+      "meaning": "大笑"
+    },
+    {
+      "word": "laundry",
+      "meaning": "待洗衣物"
+    },
+    {
+      "word": "law",
+      "meaning": "法律"
+    },
+    {
+      "word": "lawn",
+      "meaning": "草坪"
+    },
+    {
+      "word": "lawyer",
+      "meaning": "律师"
+    },
+    {
+      "word": "lay",
+      "meaning": "放置"
+    },
+    {
+      "word": "lazy",
+      "meaning": "懒惰的"
+    },
+    {
+      "word": "leader",
+      "meaning": "领队"
+    },
+    {
+      "word": "leaf",
+      "meaning": "叶子"
+    },
+    {
+      "word": "lean",
+      "meaning": "倚靠"
+    },
+    {
+      "word": "leap",
+      "meaning": "跳跃"
+    },
+    {
+      "word": "learn",
+      "meaning": "学习"
+    },
+    {
+      "word": "least",
+      "meaning": "最少"
+    },
+    {
+      "word": "leather",
+      "meaning": "皮革"
+    },
+    {
+      "word": "leave",
+      "meaning": "离开"
+    },
+    {
+      "word": "left",
+      "meaning": "左边"
+    },
+    {
+      "word": "leg",
+      "meaning": "腿"
+    },
+    {
+      "word": "lemon",
+      "meaning": "柠檬"
+    },
+    {
+      "word": "lemonade",
+      "meaning": "柠檬饮料"
+    },
+    {
+      "word": "lend",
+      "meaning": "借出"
+    },
+    {
+      "word": "length",
+      "meaning": "长度"
+    },
+    {
+      "word": "lens",
+      "meaning": "镜头"
+    },
+    {
+      "word": "leopard",
+      "meaning": "豹"
+    },
+    {
+      "word": "less",
+      "meaning": "较少"
+    },
+    {
+      "word": "lesson",
+      "meaning": "课"
+    },
+    {
+      "word": "letter",
+      "meaning": "字母"
+    },
+    {
+      "word": "lettuce",
+      "meaning": "生菜"
+    },
+    {
+      "word": "level",
+      "meaning": "水平的"
+    },
+    {
+      "word": "lever",
+      "meaning": "杠杆"
+    },
+    {
+      "word": "librarian",
+      "meaning": "图书管理员"
+    },
+    {
+      "word": "library",
+      "meaning": "图书馆"
+    },
+    {
+      "word": "lick",
+      "meaning": "舔"
+    },
+    {
+      "word": "lid",
+      "meaning": "盖子"
+    },
+    {
+      "word": "lie",
+      "meaning": "躺"
+    },
+    {
+      "word": "lift",
+      "meaning": "举起"
+    },
+    {
+      "word": "light",
+      "meaning": "光；轻的"
+    },
+    {
+      "word": "lightning",
+      "meaning": "闪电"
+    },
+    {
+      "word": "lightweight",
+      "meaning": "轻便的"
+    },
+    {
+      "word": "like",
+      "meaning": "喜欢"
+    },
+    {
+      "word": "lily",
+      "meaning": "百合"
+    },
+    {
+      "word": "lime",
+      "meaning": "青柠"
+    },
+    {
+      "word": "line",
+      "meaning": "线条"
+    },
+    {
+      "word": "link",
+      "meaning": "链接"
+    },
+    {
+      "word": "lion",
+      "meaning": "狮子"
+    },
+    {
+      "word": "lip",
+      "meaning": "嘴唇"
+    },
+    {
+      "word": "list",
+      "meaning": "清单"
+    },
+    {
+      "word": "listen",
+      "meaning": "倾听"
+    },
+    {
+      "word": "liter",
+      "meaning": "升"
+    },
+    {
+      "word": "little",
+      "meaning": "小的"
+    },
+    {
+      "word": "live",
+      "meaning": "居住"
+    },
+    {
+      "word": "lizard",
+      "meaning": "蜥蜴"
+    },
+    {
+      "word": "lobster",
+      "meaning": "龙虾"
+    },
+    {
+      "word": "local",
+      "meaning": "当地的"
+    },
+    {
+      "word": "lock",
+      "meaning": "锁"
+    },
+    {
+      "word": "locker",
+      "meaning": "储物柜"
+    },
+    {
+      "word": "log",
+      "meaning": "原木"
+    },
+    {
+      "word": "lonely",
+      "meaning": "孤独的"
+    },
+    {
+      "word": "long",
+      "meaning": "长的"
+    },
+    {
+      "word": "look",
+      "meaning": "看"
+    },
+    {
+      "word": "loose",
+      "meaning": "松的"
+    },
+    {
+      "word": "lose",
+      "meaning": "丢失"
+    },
+    {
+      "word": "lotus",
+      "meaning": "莲花"
+    },
+    {
+      "word": "loud",
+      "meaning": "大声的"
+    },
+    {
+      "word": "love",
+      "meaning": "喜爱"
+    },
+    {
+      "word": "lovely",
+      "meaning": "可爱的"
+    },
+    {
+      "word": "low",
+      "meaning": "低的"
+    },
+    {
+      "word": "lucky",
+      "meaning": "幸运的"
+    },
+    {
+      "word": "luggage",
+      "meaning": "行李"
+    },
+    {
+      "word": "lunch",
+      "meaning": "午餐"
+    },
+    {
+      "word": "lung",
+      "meaning": "肺"
+    },
+    {
+      "word": "machine",
+      "meaning": "机器"
+    },
+    {
+      "word": "magic",
+      "meaning": "魔法"
+    },
+    {
+      "word": "magnet",
+      "meaning": "磁铁"
+    },
+    {
+      "word": "make",
+      "meaning": "制作"
+    },
+    {
+      "word": "mall",
+      "meaning": "购物中心"
+    },
+    {
+      "word": "mammal",
+      "meaning": "哺乳动物"
+    },
+    {
+      "word": "man",
+      "meaning": "男人"
+    },
+    {
+      "word": "manager",
+      "meaning": "经理"
+    },
+    {
+      "word": "mango",
+      "meaning": "芒果"
+    },
+    {
+      "word": "many",
+      "meaning": "许多"
+    },
+    {
+      "word": "map",
+      "meaning": "地图"
+    },
+    {
+      "word": "maple",
+      "meaning": "枫树"
+    },
+    {
+      "word": "marathon",
+      "meaning": "马拉松"
+    },
+    {
+      "word": "marble",
+      "meaning": "弹珠"
+    },
+    {
+      "word": "march",
+      "meaning": "行进"
+    },
+    {
+      "word": "mark",
+      "meaning": "记号"
+    },
+    {
+      "word": "marker",
+      "meaning": "记号笔"
+    },
+    {
+      "word": "market",
+      "meaning": "市场"
+    },
+    {
+      "word": "mat",
+      "meaning": "垫子"
+    },
+    {
+      "word": "match",
+      "meaning": "比赛"
+    },
+    {
+      "word": "math",
+      "meaning": "数学"
+    },
+    {
+      "word": "mattress",
+      "meaning": "床垫"
+    },
+    {
+      "word": "meadow",
+      "meaning": "草地"
+    },
+    {
+      "word": "meal",
+      "meaning": "一餐"
+    },
+    {
+      "word": "meaning",
+      "meaning": "含义"
+    },
+    {
+      "word": "measure",
+      "meaning": "测量"
+    },
+    {
+      "word": "meat",
+      "meaning": "肉"
+    },
+    {
+      "word": "mechanic",
+      "meaning": "修理工"
+    },
+    {
+      "word": "medal",
+      "meaning": "奖牌"
+    },
+    {
+      "word": "medicine",
+      "meaning": "药"
+    },
+    {
+      "word": "meet",
+      "meaning": "遇见"
+    },
+    {
+      "word": "melody",
+      "meaning": "旋律"
+    },
+    {
+      "word": "melon",
+      "meaning": "甜瓜"
+    },
+    {
+      "word": "melt",
+      "meaning": "融化"
+    },
+    {
+      "word": "member",
+      "meaning": "成员"
+    },
+    {
+      "word": "menu",
+      "meaning": "菜单"
+    },
+    {
+      "word": "message",
+      "meaning": "信息"
+    },
+    {
+      "word": "messy",
+      "meaning": "凌乱的"
+    },
+    {
+      "word": "metal",
+      "meaning": "金属"
+    },
+    {
+      "word": "meter",
+      "meaning": "米"
+    },
+    {
+      "word": "microphone",
+      "meaning": "麦克风"
+    },
+    {
+      "word": "microwave",
+      "meaning": "微波炉"
+    },
+    {
+      "word": "middle",
+      "meaning": "中间"
+    },
+    {
+      "word": "midnight",
+      "meaning": "午夜"
+    },
+    {
+      "word": "mile",
+      "meaning": "英里"
+    },
+    {
+      "word": "milk",
+      "meaning": "牛奶"
+    },
+    {
+      "word": "million",
+      "meaning": "一百万"
+    },
+    {
+      "word": "mind",
+      "meaning": "介意"
+    },
+    {
+      "word": "mint",
+      "meaning": "薄荷"
+    },
+    {
+      "word": "minute",
+      "meaning": "分钟"
+    },
+    {
+      "word": "mirror",
+      "meaning": "镜子"
+    },
+    {
+      "word": "miss",
+      "meaning": "想念"
+    },
+    {
+      "word": "mist",
+      "meaning": "薄雾"
+    },
+    {
+      "word": "mistake",
+      "meaning": "错误"
+    },
+    {
+      "word": "mitten",
+      "meaning": "连指手套"
+    },
+    {
+      "word": "mix",
+      "meaning": "混合"
+    },
+    {
+      "word": "mixer",
+      "meaning": "搅拌器"
+    },
+    {
+      "word": "modern",
+      "meaning": "现代的"
+    },
+    {
+      "word": "mole",
+      "meaning": "鼹鼠"
+    },
+    {
+      "word": "moment",
+      "meaning": "瞬间"
+    },
+    {
+      "word": "money",
+      "meaning": "钱"
+    },
+    {
+      "word": "monitor",
+      "meaning": "显示器"
+    },
+    {
+      "word": "monkey",
+      "meaning": "猴子"
+    },
+    {
+      "word": "month",
+      "meaning": "月"
+    },
+    {
+      "word": "monthly",
+      "meaning": "每月"
+    },
+    {
+      "word": "monument",
+      "meaning": "纪念碑"
+    },
+    {
+      "word": "moon",
+      "meaning": "月亮"
+    },
+    {
+      "word": "moose",
+      "meaning": "驼鹿"
+    },
+    {
+      "word": "mop",
+      "meaning": "拖把"
+    },
+    {
+      "word": "more",
+      "meaning": "更多"
+    },
+    {
+      "word": "morning",
+      "meaning": "早晨"
+    },
+    {
+      "word": "mosquito",
+      "meaning": "蚊子"
+    },
+    {
+      "word": "moss",
+      "meaning": "苔藓"
+    },
+    {
+      "word": "most",
+      "meaning": "最多"
+    },
+    {
+      "word": "motel",
+      "meaning": "汽车旅馆"
+    },
+    {
+      "word": "moth",
+      "meaning": "飞蛾"
+    },
+    {
+      "word": "mother",
+      "meaning": "妈妈"
+    },
+    {
+      "word": "motor",
+      "meaning": "发动机"
+    },
+    {
+      "word": "motorcycle",
+      "meaning": "摩托车"
+    },
+    {
+      "word": "mountain",
+      "meaning": "山峰"
+    },
+    {
+      "word": "mouse",
+      "meaning": "老鼠"
+    },
+    {
+      "word": "mouth",
+      "meaning": "嘴"
+    },
+    {
+      "word": "move",
+      "meaning": "移动"
+    },
+    {
+      "word": "movie",
+      "meaning": "电影"
+    },
+    {
+      "word": "much",
+      "meaning": "许多"
+    },
+    {
+      "word": "mud",
+      "meaning": "泥"
+    },
+    {
+      "word": "muffin",
+      "meaning": "松饼"
+    },
+    {
+      "word": "mug",
+      "meaning": "马克杯"
+    },
+    {
+      "word": "multiply",
+      "meaning": "乘"
+    },
+    {
+      "word": "muscle",
+      "meaning": "肌肉"
+    },
+    {
+      "word": "museum",
+      "meaning": "博物馆"
+    },
+    {
+      "word": "mushroom",
+      "meaning": "蘑菇"
+    },
+    {
+      "word": "music",
+      "meaning": "音乐"
+    },
+    {
+      "word": "musician",
+      "meaning": "音乐家"
+    },
+    {
+      "word": "nail",
+      "meaning": "指甲"
+    },
+    {
+      "word": "napkin",
+      "meaning": "餐巾"
+    },
+    {
+      "word": "narrow",
+      "meaning": "窄的"
+    },
+    {
+      "word": "near",
+      "meaning": "在附近"
+    },
+    {
+      "word": "nearby",
+      "meaning": "在附近"
+    },
+    {
+      "word": "nearly",
+      "meaning": "将近"
+    },
+    {
+      "word": "neat",
+      "meaning": "整齐的"
+    },
+    {
+      "word": "necessary",
+      "meaning": "必要的"
+    },
+    {
+      "word": "neck",
+      "meaning": "脖子"
+    },
+    {
+      "word": "necklace",
+      "meaning": "项链"
+    },
+    {
+      "word": "need",
+      "meaning": "需要"
+    },
+    {
+      "word": "needle",
+      "meaning": "针"
+    },
+    {
+      "word": "neighbor",
+      "meaning": "邻居"
+    },
+    {
+      "word": "neighborhood",
+      "meaning": "街区"
+    },
+    {
+      "word": "neither",
+      "meaning": "两者都不"
+    },
+    {
+      "word": "nervous",
+      "meaning": "紧张的"
+    },
+    {
+      "word": "nest",
+      "meaning": "鸟巢"
+    },
+    {
+      "word": "net",
+      "meaning": "网"
+    },
+    {
+      "word": "never",
+      "meaning": "从不"
+    },
+    {
+      "word": "new",
+      "meaning": "新的"
+    },
+    {
+      "word": "next",
+      "meaning": "下一个的"
+    },
+    {
+      "word": "night",
+      "meaning": "夜晚"
+    },
+    {
+      "word": "nine",
+      "meaning": "九"
+    },
+    {
+      "word": "nineteen",
+      "meaning": "十九"
+    },
+    {
+      "word": "ninety",
+      "meaning": "九十"
+    },
+    {
+      "word": "ninth",
+      "meaning": "第九"
+    },
+    {
+      "word": "nod",
+      "meaning": "点头"
+    },
+    {
+      "word": "noisy",
+      "meaning": "吵闹的"
+    },
+    {
+      "word": "noodle",
+      "meaning": "面条"
+    },
+    {
+      "word": "noon",
+      "meaning": "正午"
+    },
+    {
+      "word": "north",
+      "meaning": "北"
+    },
+    {
+      "word": "northern",
+      "meaning": "北方的"
+    },
+    {
+      "word": "nose",
+      "meaning": "鼻子"
+    },
+    {
+      "word": "note",
+      "meaning": "笔记"
+    },
+    {
+      "word": "notebook",
+      "meaning": "笔记本"
+    },
+    {
+      "word": "now",
+      "meaning": "现在"
+    },
+    {
+      "word": "nowhere",
+      "meaning": "无处"
+    },
+    {
+      "word": "number",
+      "meaning": "数字"
+    },
+    {
+      "word": "nurse",
+      "meaning": "护士"
+    },
+    {
+      "word": "nursery",
+      "meaning": "托儿所"
+    },
+    {
+      "word": "nut",
+      "meaning": "坚果"
+    },
+    {
+      "word": "oak",
+      "meaning": "橡树"
+    },
+    {
+      "word": "oar",
+      "meaning": "船桨"
+    },
+    {
+      "word": "oat",
+      "meaning": "燕麦"
+    },
+    {
+      "word": "obey",
+      "meaning": "遵守"
+    },
+    {
+      "word": "ocean",
+      "meaning": "海洋"
+    },
+    {
+      "word": "octopus",
+      "meaning": "章鱼"
+    },
+    {
+      "word": "offer",
+      "meaning": "提供"
+    },
+    {
+      "word": "office",
+      "meaning": "办公室"
+    },
+    {
+      "word": "officer",
+      "meaning": "警官"
+    },
+    {
+      "word": "offline",
+      "meaning": "离线的"
+    },
+    {
+      "word": "often",
+      "meaning": "经常"
+    },
+    {
+      "word": "oil",
+      "meaning": "油"
+    },
+    {
+      "word": "old",
+      "meaning": "老的"
+    },
+    {
+      "word": "olive",
+      "meaning": "橄榄"
+    },
+    {
+      "word": "once",
+      "meaning": "一次"
+    },
+    {
+      "word": "one",
+      "meaning": "一"
+    },
+    {
+      "word": "onion",
+      "meaning": "洋葱"
+    },
+    {
+      "word": "online",
+      "meaning": "在线的"
+    },
+    {
+      "word": "only",
+      "meaning": "仅仅"
+    },
+    {
+      "word": "open",
+      "meaning": "打开"
+    },
+    {
+      "word": "opera",
+      "meaning": "歌剧"
+    },
+    {
+      "word": "orange",
+      "meaning": "橙子；橙色"
+    },
+    {
+      "word": "orchard",
+      "meaning": "果园"
+    },
+    {
+      "word": "orchid",
+      "meaning": "兰花"
+    },
+    {
+      "word": "order",
+      "meaning": "点餐"
+    },
+    {
+      "word": "ordinary",
+      "meaning": "普通的"
+    },
+    {
+      "word": "organize",
+      "meaning": "整理"
+    },
+    {
+      "word": "ostrich",
+      "meaning": "鸵鸟"
+    },
+    {
+      "word": "other",
+      "meaning": "其他的"
+    },
+    {
+      "word": "otter",
+      "meaning": "水獭"
+    },
+    {
+      "word": "outside",
+      "meaning": "在外面"
+    },
+    {
+      "word": "oval",
+      "meaning": "椭圆形"
+    },
+    {
+      "word": "oven",
+      "meaning": "烤箱"
+    },
+    {
+      "word": "over",
+      "meaning": "在……上面"
+    },
+    {
+      "word": "owl",
+      "meaning": "猫头鹰"
+    },
+    {
+      "word": "own",
+      "meaning": "拥有"
+    },
+    {
+      "word": "pack",
+      "meaning": "打包"
+    },
+    {
+      "word": "package",
+      "meaning": "包裹"
+    },
+    {
+      "word": "paddle",
+      "meaning": "短桨"
+    },
+    {
+      "word": "page",
+      "meaning": "页"
+    },
+    {
+      "word": "pain",
+      "meaning": "疼痛"
+    },
+    {
+      "word": "paint",
+      "meaning": "用颜料画"
+    },
+    {
+      "word": "painter",
+      "meaning": "画家"
+    },
+    {
+      "word": "painting",
+      "meaning": "绘画"
+    },
+    {
+      "word": "pair",
+      "meaning": "一对"
+    },
+    {
+      "word": "pajamas",
+      "meaning": "睡衣"
+    },
+    {
+      "word": "palace",
+      "meaning": "宫殿"
+    },
+    {
+      "word": "pale",
+      "meaning": "浅色的"
+    },
+    {
+      "word": "palm",
+      "meaning": "手掌；棕榈树"
+    },
+    {
+      "word": "pan",
+      "meaning": "平底锅"
+    },
+    {
+      "word": "pancake",
+      "meaning": "薄煎饼"
+    },
+    {
+      "word": "panda",
+      "meaning": "大熊猫"
+    },
+    {
+      "word": "pants",
+      "meaning": "裤子"
+    },
+    {
+      "word": "papaya",
+      "meaning": "木瓜"
+    },
+    {
+      "word": "paper",
+      "meaning": "纸"
+    },
+    {
+      "word": "paragraph",
+      "meaning": "段落"
+    },
+    {
+      "word": "parcel",
+      "meaning": "包裹"
+    },
+    {
+      "word": "parent",
+      "meaning": "家长"
+    },
+    {
+      "word": "park",
+      "meaning": "公园"
+    },
+    {
+      "word": "parking",
+      "meaning": "停车"
+    },
+    {
+      "word": "parrot",
+      "meaning": "鹦鹉"
+    },
+    {
+      "word": "partner",
+      "meaning": "搭档"
+    },
+    {
+      "word": "party",
+      "meaning": "聚会"
+    },
+    {
+      "word": "pass",
+      "meaning": "递给"
+    },
+    {
+      "word": "passenger",
+      "meaning": "乘客"
+    },
+    {
+      "word": "passport",
+      "meaning": "护照"
+    },
+    {
+      "word": "password",
+      "meaning": "密码"
+    },
+    {
+      "word": "past",
+      "meaning": "过去"
+    },
+    {
+      "word": "pasta",
+      "meaning": "意大利面"
+    },
+    {
+      "word": "paste",
+      "meaning": "粘贴"
+    },
+    {
+      "word": "path",
+      "meaning": "小径"
+    },
+    {
+      "word": "patient",
+      "meaning": "耐心的"
+    },
+    {
+      "word": "pattern",
+      "meaning": "图案"
+    },
+    {
+      "word": "pause",
+      "meaning": "暂停"
+    },
+    {
+      "word": "paw",
+      "meaning": "兽爪"
+    },
+    {
+      "word": "pay",
+      "meaning": "支付"
+    },
+    {
+      "word": "pea",
+      "meaning": "豌豆"
+    },
+    {
+      "word": "peach",
+      "meaning": "桃子"
+    },
+    {
+      "word": "peacock",
+      "meaning": "孔雀"
+    },
+    {
+      "word": "peanut",
+      "meaning": "花生"
+    },
+    {
+      "word": "pear",
+      "meaning": "梨"
+    },
+    {
+      "word": "pebble",
+      "meaning": "鹅卵石"
+    },
+    {
+      "word": "pedal",
+      "meaning": "踏板"
+    },
+    {
+      "word": "peek",
+      "meaning": "偷看"
+    },
+    {
+      "word": "peel",
+      "meaning": "削皮"
+    },
+    {
+      "word": "pen",
+      "meaning": "钢笔"
+    },
+    {
+      "word": "pencil",
+      "meaning": "铅笔"
+    },
+    {
+      "word": "penguin",
+      "meaning": "企鹅"
+    },
+    {
+      "word": "people",
+      "meaning": "人们"
+    },
+    {
+      "word": "pepper",
+      "meaning": "胡椒"
+    },
+    {
+      "word": "percent",
+      "meaning": "百分之"
+    },
+    {
+      "word": "perfect",
+      "meaning": "完美的"
+    },
+    {
+      "word": "perform",
+      "meaning": "演出"
+    },
+    {
+      "word": "perhaps",
+      "meaning": "也许"
+    },
+    {
+      "word": "permission",
+      "meaning": "许可"
+    },
+    {
+      "word": "person",
+      "meaning": "人"
+    },
+    {
+      "word": "personal",
+      "meaning": "个人的"
+    },
+    {
+      "word": "pet",
+      "meaning": "宠物"
+    },
+    {
+      "word": "petal",
+      "meaning": "花瓣"
+    },
+    {
+      "word": "pharmacy",
+      "meaning": "药店"
+    },
+    {
+      "word": "phone",
+      "meaning": "电话"
+    },
+    {
+      "word": "photo",
+      "meaning": "照片"
+    },
+    {
+      "word": "photographer",
+      "meaning": "摄影师"
+    },
+    {
+      "word": "piano",
+      "meaning": "钢琴"
+    },
+    {
+      "word": "pick",
+      "meaning": "挑选"
+    },
+    {
+      "word": "picnic",
+      "meaning": "野餐"
+    },
+    {
+      "word": "picture",
+      "meaning": "图片"
+    },
+    {
+      "word": "pie",
+      "meaning": "馅饼"
+    },
+    {
+      "word": "piece",
+      "meaning": "一块"
+    },
+    {
+      "word": "pig",
+      "meaning": "猪"
+    },
+    {
+      "word": "pigeon",
+      "meaning": "鸽子"
+    },
+    {
+      "word": "pillow",
+      "meaning": "枕头"
+    },
+    {
+      "word": "pilot",
+      "meaning": "飞行员"
+    },
+    {
+      "word": "pin",
+      "meaning": "别针"
+    },
+    {
+      "word": "pine",
+      "meaning": "松树"
+    },
+    {
+      "word": "pineapple",
+      "meaning": "菠萝"
+    },
+    {
+      "word": "pink",
+      "meaning": "粉色"
+    },
+    {
+      "word": "pipe",
+      "meaning": "管道"
+    },
+    {
+      "word": "pizza",
+      "meaning": "比萨"
+    },
+    {
+      "word": "plain",
+      "meaning": "平原；朴素的"
+    },
+    {
+      "word": "plan",
+      "meaning": "计划"
+    },
+    {
+      "word": "planet",
+      "meaning": "行星"
+    },
+    {
+      "word": "plank",
+      "meaning": "木板"
+    },
+    {
+      "word": "plant",
+      "meaning": "种植"
+    },
+    {
+      "word": "plastic",
+      "meaning": "塑料"
+    },
+    {
+      "word": "plate",
+      "meaning": "盘子"
+    },
+    {
+      "word": "platform",
+      "meaning": "站台"
+    },
+    {
+      "word": "play",
+      "meaning": "玩"
+    },
+    {
+      "word": "player",
+      "meaning": "运动员"
+    },
+    {
+      "word": "playground",
+      "meaning": "操场"
+    },
+    {
+      "word": "pleased",
+      "meaning": "满意的"
+    },
+    {
+      "word": "pliers",
+      "meaning": "钳子"
+    },
+    {
+      "word": "plug",
+      "meaning": "插头"
+    },
+    {
+      "word": "plum",
+      "meaning": "李子"
+    },
+    {
+      "word": "pocket",
+      "meaning": "口袋"
+    },
+    {
+      "word": "poem",
+      "meaning": "诗"
+    },
+    {
+      "word": "poet",
+      "meaning": "诗人"
+    },
+    {
+      "word": "point",
+      "meaning": "分数"
+    },
+    {
+      "word": "polish",
+      "meaning": "擦亮"
+    },
+    {
+      "word": "polite",
+      "meaning": "有礼貌的"
+    },
+    {
+      "word": "pond",
+      "meaning": "池塘"
+    },
+    {
+      "word": "pony",
+      "meaning": "矮种马"
+    },
+    {
+      "word": "pool",
+      "meaning": "游泳池"
+    },
+    {
+      "word": "poor",
+      "meaning": "贫穷的"
+    },
+    {
+      "word": "popcorn",
+      "meaning": "爆米花"
+    },
+    {
+      "word": "poppy",
+      "meaning": "罂粟花"
+    },
+    {
+      "word": "popular",
+      "meaning": "受欢迎的"
+    },
+    {
+      "word": "porch",
+      "meaning": "门廊"
+    },
+    {
+      "word": "pork",
+      "meaning": "猪肉"
+    },
+    {
+      "word": "port",
+      "meaning": "港口"
+    },
+    {
+      "word": "possible",
+      "meaning": "可能的"
+    },
+    {
+      "word": "postcard",
+      "meaning": "明信片"
+    },
+    {
+      "word": "poster",
+      "meaning": "海报"
+    },
+    {
+      "word": "postman",
+      "meaning": "邮递员"
+    },
+    {
+      "word": "pot",
+      "meaning": "锅"
+    },
+    {
+      "word": "potato",
+      "meaning": "土豆"
+    },
+    {
+      "word": "pound",
+      "meaning": "磅"
+    },
+    {
+      "word": "pour",
+      "meaning": "倒入"
+    },
+    {
+      "word": "power",
+      "meaning": "动力"
+    },
+    {
+      "word": "practice",
+      "meaning": "练习"
+    },
+    {
+      "word": "prefer",
+      "meaning": "更喜欢"
+    },
+    {
+      "word": "prepare",
+      "meaning": "准备"
+    },
+    {
+      "word": "present",
+      "meaning": "礼物"
+    },
+    {
+      "word": "press",
+      "meaning": "按下"
+    },
+    {
+      "word": "pretend",
+      "meaning": "假装"
+    },
+    {
+      "word": "pretty",
+      "meaning": "漂亮的"
+    },
+    {
+      "word": "price",
+      "meaning": "价格"
+    },
+    {
+      "word": "print",
+      "meaning": "打印"
+    },
+    {
+      "word": "printer",
+      "meaning": "打印机"
+    },
+    {
+      "word": "prison",
+      "meaning": "监狱"
+    },
+    {
+      "word": "private",
+      "meaning": "私人的"
+    },
+    {
+      "word": "prize",
+      "meaning": "奖品"
+    },
+    {
+      "word": "probably",
+      "meaning": "大概"
+    },
+    {
+      "word": "project",
+      "meaning": "项目"
+    },
+    {
+      "word": "promise",
+      "meaning": "承诺"
+    },
+    {
+      "word": "pronounce",
+      "meaning": "发音"
+    },
+    {
+      "word": "protect",
+      "meaning": "保护"
+    },
+    {
+      "word": "proud",
+      "meaning": "自豪的"
+    },
+    {
+      "word": "public",
+      "meaning": "公共的"
+    },
+    {
+      "word": "pudding",
+      "meaning": "布丁"
+    },
+    {
+      "word": "pull",
+      "meaning": "拉"
+    },
+    {
+      "word": "pump",
+      "meaning": "泵"
+    },
+    {
+      "word": "pumpkin",
+      "meaning": "南瓜"
+    },
+    {
+      "word": "puppet",
+      "meaning": "木偶"
+    },
+    {
+      "word": "puppy",
+      "meaning": "小狗"
+    },
+    {
+      "word": "purple",
+      "meaning": "紫色"
+    },
+    {
+      "word": "purse",
+      "meaning": "小钱包"
+    },
+    {
+      "word": "push",
+      "meaning": "推"
+    },
+    {
+      "word": "puzzle",
+      "meaning": "拼图"
+    },
+    {
+      "word": "quarter",
+      "meaning": "四分之一"
+    },
+    {
+      "word": "question",
+      "meaning": "问题"
+    },
+    {
+      "word": "quick",
+      "meaning": "快的"
+    },
+    {
+      "word": "quickly",
+      "meaning": "迅速地"
+    },
+    {
+      "word": "quiet",
+      "meaning": "安静的"
+    },
+    {
+      "word": "quietly",
+      "meaning": "安静地"
+    },
+    {
+      "word": "quilt",
+      "meaning": "被子"
+    },
+    {
+      "word": "quite",
+      "meaning": "相当"
+    },
+    {
+      "word": "quiz",
+      "meaning": "小测验"
+    },
+    {
+      "word": "rabbit",
+      "meaning": "兔子"
+    },
+    {
+      "word": "raccoon",
+      "meaning": "浣熊"
+    },
+    {
+      "word": "race",
+      "meaning": "赛跑"
+    },
+    {
+      "word": "racing",
+      "meaning": "竞速比赛"
+    },
+    {
+      "word": "racket",
+      "meaning": "球拍"
+    },
+    {
+      "word": "radio",
+      "meaning": "收音机"
+    },
+    {
+      "word": "radish",
+      "meaning": "小萝卜"
+    },
+    {
+      "word": "raft",
+      "meaning": "木筏"
+    },
+    {
+      "word": "railway",
+      "meaning": "铁路"
+    },
+    {
+      "word": "rain",
+      "meaning": "雨"
+    },
+    {
+      "word": "rainbow",
+      "meaning": "彩虹"
+    },
+    {
+      "word": "raincoat",
+      "meaning": "雨衣"
+    },
+    {
+      "word": "rainy",
+      "meaning": "多雨的"
+    },
+    {
+      "word": "raise",
+      "meaning": "举起"
+    },
+    {
+      "word": "raisin",
+      "meaning": "葡萄干"
+    },
+    {
+      "word": "rake",
+      "meaning": "耙子"
+    },
+    {
+      "word": "raspberry",
+      "meaning": "树莓"
+    },
+    {
+      "word": "rat",
+      "meaning": "大鼠"
+    },
+    {
+      "word": "rather",
+      "meaning": "颇为"
+    },
+    {
+      "word": "raw",
+      "meaning": "生的"
+    },
+    {
+      "word": "reach",
+      "meaning": "到达"
+    },
+    {
+      "word": "read",
+      "meaning": "阅读"
+    },
+    {
+      "word": "reading",
+      "meaning": "阅读"
+    },
+    {
+      "word": "ready",
+      "meaning": "准备好的"
+    },
+    {
+      "word": "real",
+      "meaning": "真的"
+    },
+    {
+      "word": "really",
+      "meaning": "确实"
+    },
+    {
+      "word": "reason",
+      "meaning": "原因"
+    },
+    {
+      "word": "receipt",
+      "meaning": "收据"
+    },
+    {
+      "word": "receive",
+      "meaning": "收到"
+    },
+    {
+      "word": "recipe",
+      "meaning": "食谱"
+    },
+    {
+      "word": "record",
+      "meaning": "记录"
+    },
+    {
+      "word": "recording",
+      "meaning": "录音"
+    },
+    {
+      "word": "recover",
+      "meaning": "恢复"
+    },
+    {
+      "word": "rectangle",
+      "meaning": "长方形"
+    },
+    {
+      "word": "red",
+      "meaning": "红色"
+    },
+    {
+      "word": "referee",
+      "meaning": "裁判员"
+    },
+    {
+      "word": "refuse",
+      "meaning": "拒绝"
+    },
+    {
+      "word": "relative",
+      "meaning": "亲戚"
+    },
+    {
+      "word": "relax",
+      "meaning": "放松"
+    },
+    {
+      "word": "relay",
+      "meaning": "接力赛"
+    },
+    {
+      "word": "remember",
+      "meaning": "记得"
+    },
+    {
+      "word": "remind",
+      "meaning": "提醒"
+    },
+    {
+      "word": "remove",
+      "meaning": "移走"
+    },
+    {
+      "word": "rent",
+      "meaning": "租"
+    },
+    {
+      "word": "repair",
+      "meaning": "修理"
+    },
+    {
+      "word": "repeat",
+      "meaning": "重复"
+    },
+    {
+      "word": "replace",
+      "meaning": "替换"
+    },
+    {
+      "word": "replay",
+      "meaning": "重放"
+    },
+    {
+      "word": "reply",
+      "meaning": "回答"
+    },
+    {
+      "word": "report",
+      "meaning": "报告"
+    },
+    {
+      "word": "reporter",
+      "meaning": "记者"
+    },
+    {
+      "word": "reptile",
+      "meaning": "爬行动物"
+    },
+    {
+      "word": "rescue",
+      "meaning": "营救"
+    },
+    {
+      "word": "rest",
+      "meaning": "休息"
+    },
+    {
+      "word": "restart",
+      "meaning": "重新开始"
+    },
+    {
+      "word": "restaurant",
+      "meaning": "餐馆"
+    },
+    {
+      "word": "return",
+      "meaning": "返回"
+    },
+    {
+      "word": "review",
+      "meaning": "复习"
+    },
+    {
+      "word": "rhino",
+      "meaning": "犀牛"
+    },
+    {
+      "word": "rhyme",
+      "meaning": "押韵"
+    },
+    {
+      "word": "rhythm",
+      "meaning": "节奏"
+    },
+    {
+      "word": "ribbon",
+      "meaning": "丝带"
+    },
+    {
+      "word": "rice",
+      "meaning": "米饭"
+    },
+    {
+      "word": "rich",
+      "meaning": "富有的"
+    },
+    {
+      "word": "right",
+      "meaning": "右边"
+    },
+    {
+      "word": "ring",
+      "meaning": "戒指"
+    },
+    {
+      "word": "rinse",
+      "meaning": "冲洗"
+    },
+    {
+      "word": "ripe",
+      "meaning": "成熟的"
+    },
+    {
+      "word": "rise",
+      "meaning": "升起"
+    },
+    {
+      "word": "rival",
+      "meaning": "对手"
+    },
+    {
+      "word": "river",
+      "meaning": "河"
+    },
+    {
+      "word": "road",
+      "meaning": "公路"
+    },
+    {
+      "word": "roast",
+      "meaning": "烤"
+    },
+    {
+      "word": "robin",
+      "meaning": "知更鸟"
+    },
+    {
+      "word": "robot",
+      "meaning": "机器人"
+    },
+    {
+      "word": "rock",
+      "meaning": "岩石"
+    },
+    {
+      "word": "rocket",
+      "meaning": "火箭"
+    },
+    {
+      "word": "roll",
+      "meaning": "面包卷"
+    },
+    {
+      "word": "roller",
+      "meaning": "滚轮"
+    },
+    {
+      "word": "roof",
+      "meaning": "屋顶"
+    },
+    {
+      "word": "room",
+      "meaning": "房间"
+    },
+    {
+      "word": "rooster",
+      "meaning": "公鸡"
+    },
+    {
+      "word": "root",
+      "meaning": "根"
+    },
+    {
+      "word": "rope",
+      "meaning": "绳索"
+    },
+    {
+      "word": "rose",
+      "meaning": "玫瑰"
+    },
+    {
+      "word": "rough",
+      "meaning": "粗糙的"
+    },
+    {
+      "word": "round",
+      "meaning": "圆的"
+    },
+    {
+      "word": "route",
+      "meaning": "路线"
+    },
+    {
+      "word": "rowing",
+      "meaning": "划船"
+    },
+    {
+      "word": "rubber",
+      "meaning": "橡胶"
+    },
+    {
+      "word": "rude",
+      "meaning": "粗鲁的"
+    },
+    {
+      "word": "rug",
+      "meaning": "小地毯"
+    },
+    {
+      "word": "rugby",
+      "meaning": "英式橄榄球"
+    },
+    {
+      "word": "rule",
+      "meaning": "规则"
+    },
+    {
+      "word": "ruler",
+      "meaning": "直尺"
+    },
+    {
+      "word": "run",
+      "meaning": "跑"
+    },
+    {
+      "word": "runner",
+      "meaning": "跑步的人"
+    },
+    {
+      "word": "sad",
+      "meaning": "悲伤的"
+    },
+    {
+      "word": "safe",
+      "meaning": "安全的"
+    },
+    {
+      "word": "safety",
+      "meaning": "安全"
+    },
+    {
+      "word": "sail",
+      "meaning": "帆"
+    },
+    {
+      "word": "sailing",
+      "meaning": "帆船运动"
+    },
+    {
+      "word": "sailor",
+      "meaning": "水手"
+    },
+    {
+      "word": "salad",
+      "meaning": "沙拉"
+    },
+    {
+      "word": "sale",
+      "meaning": "出售"
+    },
+    {
+      "word": "salt",
+      "meaning": "盐"
+    },
+    {
+      "word": "salty",
+      "meaning": "咸的"
+    },
+    {
+      "word": "same",
+      "meaning": "相同的"
+    },
+    {
+      "word": "sand",
+      "meaning": "沙"
+    },
+    {
+      "word": "sandal",
+      "meaning": "凉鞋"
+    },
+    {
+      "word": "sandwich",
+      "meaning": "三明治"
+    },
+    {
+      "word": "satellite",
+      "meaning": "卫星"
+    },
+    {
+      "word": "sauce",
+      "meaning": "酱汁"
+    },
+    {
+      "word": "sausage",
+      "meaning": "香肠"
+    },
+    {
+      "word": "save",
+      "meaning": "保存"
+    },
+    {
+      "word": "saw",
+      "meaning": "锯子"
+    },
+    {
+      "word": "say",
+      "meaning": "说"
+    },
+    {
+      "word": "scale",
+      "meaning": "秤"
+    },
+    {
+      "word": "scared",
+      "meaning": "惊恐的"
+    },
+    {
+      "word": "scarf",
+      "meaning": "围巾"
+    },
+    {
+      "word": "scatter",
+      "meaning": "撒开"
+    },
+    {
+      "word": "school",
+      "meaning": "学校"
+    },
+    {
+      "word": "science",
+      "meaning": "科学"
+    },
+    {
+      "word": "scientist",
+      "meaning": "科学家"
+    },
+    {
+      "word": "scissors",
+      "meaning": "剪刀"
+    },
+    {
+      "word": "scooter",
+      "meaning": "滑板车"
+    },
+    {
+      "word": "score",
+      "meaning": "得分"
+    },
+    {
+      "word": "scream",
+      "meaning": "尖叫"
+    },
+    {
+      "word": "screen",
+      "meaning": "屏幕"
+    },
+    {
+      "word": "screw",
+      "meaning": "螺丝"
+    },
+    {
+      "word": "screwdriver",
+      "meaning": "螺丝刀"
+    },
+    {
+      "word": "scrub",
+      "meaning": "刷洗"
+    },
+    {
+      "word": "sea",
+      "meaning": "海洋"
+    },
+    {
+      "word": "seahorse",
+      "meaning": "海马"
+    },
+    {
+      "word": "seal",
+      "meaning": "海豹"
+    },
+    {
+      "word": "search",
+      "meaning": "搜索"
+    },
+    {
+      "word": "season",
+      "meaning": "季节"
+    },
+    {
+      "word": "seat",
+      "meaning": "座位"
+    },
+    {
+      "word": "seatbelt",
+      "meaning": "安全带"
+    },
+    {
+      "word": "second",
+      "meaning": "秒"
+    },
+    {
+      "word": "secret",
+      "meaning": "秘密"
+    },
+    {
+      "word": "see",
+      "meaning": "看见"
+    },
+    {
+      "word": "seed",
+      "meaning": "种子"
+    },
+    {
+      "word": "seldom",
+      "meaning": "很少"
+    },
+    {
+      "word": "selfish",
+      "meaning": "自私的"
+    },
+    {
+      "word": "sell",
+      "meaning": "卖"
+    },
+    {
+      "word": "send",
+      "meaning": "发送"
+    },
+    {
+      "word": "sentence",
+      "meaning": "句子"
+    },
+    {
+      "word": "separate",
+      "meaning": "分开"
+    },
+    {
+      "word": "serious",
+      "meaning": "严肃的"
+    },
+    {
+      "word": "serve",
+      "meaning": "服务"
+    },
+    {
+      "word": "seven",
+      "meaning": "七"
+    },
+    {
+      "word": "seventeen",
+      "meaning": "十七"
+    },
+    {
+      "word": "seventh",
+      "meaning": "第七"
+    },
+    {
+      "word": "seventy",
+      "meaning": "七十"
+    },
+    {
+      "word": "several",
+      "meaning": "几个"
+    },
+    {
+      "word": "shade",
+      "meaning": "阴凉处"
+    },
+    {
+      "word": "shadow",
+      "meaning": "影子"
+    },
+    {
+      "word": "shake",
+      "meaning": "摇动"
+    },
+    {
+      "word": "shallow",
+      "meaning": "浅的"
+    },
+    {
+      "word": "shampoo",
+      "meaning": "洗发水"
+    },
+    {
+      "word": "shape",
+      "meaning": "形状"
+    },
+    {
+      "word": "share",
+      "meaning": "分享"
+    },
+    {
+      "word": "shark",
+      "meaning": "鲨鱼"
+    },
+    {
+      "word": "sharp",
+      "meaning": "锋利的"
+    },
+    {
+      "word": "shave",
+      "meaning": "刮胡子"
+    },
+    {
+      "word": "sheep",
+      "meaning": "绵羊"
+    },
+    {
+      "word": "sheet",
+      "meaning": "床单"
+    },
+    {
+      "word": "shelf",
+      "meaning": "架子"
+    },
+    {
+      "word": "shell",
+      "meaning": "外壳"
+    },
+    {
+      "word": "shiny",
+      "meaning": "闪亮的"
+    },
+    {
+      "word": "ship",
+      "meaning": "轮船"
+    },
+    {
+      "word": "shirt",
+      "meaning": "衬衫"
+    },
+    {
+      "word": "shoe",
+      "meaning": "鞋"
+    },
+    {
+      "word": "shop",
+      "meaning": "商店"
+    },
+    {
+      "word": "shore",
+      "meaning": "岸"
+    },
+    {
+      "word": "short",
+      "meaning": "短的"
+    },
+    {
+      "word": "shorts",
+      "meaning": "短裤"
+    },
+    {
+      "word": "shoulder",
+      "meaning": "肩膀"
+    },
+    {
+      "word": "shout",
+      "meaning": "大喊"
+    },
+    {
+      "word": "shovel",
+      "meaning": "铲子"
+    },
+    {
+      "word": "show",
+      "meaning": "演出"
+    },
+    {
+      "word": "shower",
+      "meaning": "淋浴"
+    },
+    {
+      "word": "shrimp",
+      "meaning": "虾"
+    },
+    {
+      "word": "shut",
+      "meaning": "关上"
+    },
+    {
+      "word": "shy",
+      "meaning": "害羞的"
+    },
+    {
+      "word": "sick",
+      "meaning": "生病的"
+    },
+    {
+      "word": "side",
+      "meaning": "侧面"
+    },
+    {
+      "word": "sidewalk",
+      "meaning": "人行道"
+    },
+    {
+      "word": "sign",
+      "meaning": "标志"
+    },
+    {
+      "word": "signal",
+      "meaning": "信号"
+    },
+    {
+      "word": "silent",
+      "meaning": "无声的"
+    },
+    {
+      "word": "silk",
+      "meaning": "丝绸"
+    },
+    {
+      "word": "silly",
+      "meaning": "傻乎乎的"
+    },
+    {
+      "word": "silver",
+      "meaning": "银"
+    },
+    {
+      "word": "similar",
+      "meaning": "相似的"
+    },
+    {
+      "word": "simple",
+      "meaning": "简单的"
+    },
+    {
+      "word": "since",
+      "meaning": "自从"
+    },
+    {
+      "word": "sing",
+      "meaning": "唱歌"
+    },
+    {
+      "word": "singer",
+      "meaning": "歌手"
+    },
+    {
+      "word": "single",
+      "meaning": "单一的"
+    },
+    {
+      "word": "sink",
+      "meaning": "水槽；下沉"
+    },
+    {
+      "word": "sip",
+      "meaning": "抿一口"
+    },
+    {
+      "word": "sister",
+      "meaning": "姐妹"
+    },
+    {
+      "word": "sit",
+      "meaning": "坐"
+    },
+    {
+      "word": "six",
+      "meaning": "六"
+    },
+    {
+      "word": "sixteen",
+      "meaning": "十六"
+    },
+    {
+      "word": "sixth",
+      "meaning": "第六"
+    },
+    {
+      "word": "sixty",
+      "meaning": "六十"
+    },
+    {
+      "word": "size",
+      "meaning": "大小"
+    },
+    {
+      "word": "skate",
+      "meaning": "滑冰"
+    },
+    {
+      "word": "skateboard",
+      "meaning": "滑板"
+    },
+    {
+      "word": "skating",
+      "meaning": "滑冰"
+    },
+    {
+      "word": "ski",
+      "meaning": "滑雪"
+    },
+    {
+      "word": "skiing",
+      "meaning": "滑雪"
+    },
+    {
+      "word": "skin",
+      "meaning": "皮肤"
+    },
+    {
+      "word": "skip",
+      "meaning": "蹦跳"
+    },
+    {
+      "word": "skirt",
+      "meaning": "裙子"
+    },
+    {
+      "word": "sky",
+      "meaning": "天空"
+    },
+    {
+      "word": "sleep",
+      "meaning": "睡觉"
+    },
+    {
+      "word": "sleepy",
+      "meaning": "困倦的"
+    },
+    {
+      "word": "sleeve",
+      "meaning": "袖子"
+    },
+    {
+      "word": "slice",
+      "meaning": "薄片"
+    },
+    {
+      "word": "slide",
+      "meaning": "滑动"
+    },
+    {
+      "word": "slip",
+      "meaning": "滑倒"
+    },
+    {
+      "word": "slipper",
+      "meaning": "拖鞋"
+    },
+    {
+      "word": "slippery",
+      "meaning": "滑的"
+    },
+    {
+      "word": "sloth",
+      "meaning": "树懒"
+    },
+    {
+      "word": "slow",
+      "meaning": "慢的"
+    },
+    {
+      "word": "slowly",
+      "meaning": "慢慢地"
+    },
+    {
+      "word": "slug",
+      "meaning": "蛞蝓"
+    },
+    {
+      "word": "small",
+      "meaning": "小的"
+    },
+    {
+      "word": "smart",
+      "meaning": "机灵的"
+    },
+    {
+      "word": "smartphone",
+      "meaning": "智能手机"
+    },
+    {
+      "word": "smell",
+      "meaning": "闻"
+    },
+    {
+      "word": "smile",
+      "meaning": "微笑"
+    },
+    {
+      "word": "smooth",
+      "meaning": "光滑的"
+    },
+    {
+      "word": "smoothie",
+      "meaning": "果昔"
+    },
+    {
+      "word": "snack",
+      "meaning": "点心"
+    },
+    {
+      "word": "snail",
+      "meaning": "蜗牛"
+    },
+    {
+      "word": "snake",
+      "meaning": "蛇"
+    },
+    {
+      "word": "sneeze",
+      "meaning": "打喷嚏"
+    },
+    {
+      "word": "snore",
+      "meaning": "打呼噜"
+    },
+    {
+      "word": "snow",
+      "meaning": "雪"
+    },
+    {
+      "word": "snowy",
+      "meaning": "下雪的"
+    },
+    {
+      "word": "soak",
+      "meaning": "浸泡"
+    },
+    {
+      "word": "soap",
+      "meaning": "肥皂"
+    },
+    {
+      "word": "soccer",
+      "meaning": "足球"
+    },
+    {
+      "word": "sock",
+      "meaning": "短袜"
+    },
+    {
+      "word": "socket",
+      "meaning": "插座"
+    },
+    {
+      "word": "soda",
+      "meaning": "汽水"
+    },
+    {
+      "word": "sofa",
+      "meaning": "沙发"
+    },
+    {
+      "word": "soft",
+      "meaning": "柔软的"
+    },
+    {
+      "word": "softball",
+      "meaning": "垒球"
+    },
+    {
+      "word": "soil",
+      "meaning": "土壤"
+    },
+    {
+      "word": "solar",
+      "meaning": "太阳能的"
+    },
+    {
+      "word": "soldier",
+      "meaning": "士兵"
+    },
+    {
+      "word": "solid",
+      "meaning": "固体的"
+    },
+    {
+      "word": "solve",
+      "meaning": "解决"
+    },
+    {
+      "word": "some",
+      "meaning": "一些"
+    },
+    {
+      "word": "sometimes",
+      "meaning": "有时"
+    },
+    {
+      "word": "somewhere",
+      "meaning": "某处"
+    },
+    {
+      "word": "son",
+      "meaning": "儿子"
+    },
+    {
+      "word": "song",
+      "meaning": "歌曲"
+    },
+    {
+      "word": "soon",
+      "meaning": "不久"
+    },
+    {
+      "word": "sore",
+      "meaning": "酸痛的"
+    },
+    {
+      "word": "sorry",
+      "meaning": "抱歉的"
+    },
+    {
+      "word": "sort",
+      "meaning": "分类"
+    },
+    {
+      "word": "sound",
+      "meaning": "声音"
+    },
+    {
+      "word": "soup",
+      "meaning": "汤"
+    },
+    {
+      "word": "sour",
+      "meaning": "酸的"
+    },
+    {
+      "word": "south",
+      "meaning": "南"
+    },
+    {
+      "word": "southern",
+      "meaning": "南方的"
+    },
+    {
+      "word": "sow",
+      "meaning": "播种"
+    },
+    {
+      "word": "space",
+      "meaning": "太空"
+    },
+    {
+      "word": "spaghetti",
+      "meaning": "意大利细面"
+    },
+    {
+      "word": "sparrow",
+      "meaning": "麻雀"
+    },
+    {
+      "word": "speak",
+      "meaning": "说话"
+    },
+    {
+      "word": "speaker",
+      "meaning": "扬声器"
+    },
+    {
+      "word": "special",
+      "meaning": "特别的"
+    },
+    {
+      "word": "spell",
+      "meaning": "拼写"
+    },
+    {
+      "word": "spelling",
+      "meaning": "拼写"
+    },
+    {
+      "word": "spend",
+      "meaning": "花费"
+    },
+    {
+      "word": "sphere",
+      "meaning": "球体"
+    },
+    {
+      "word": "spice",
+      "meaning": "香料"
+    },
+    {
+      "word": "spicy",
+      "meaning": "辣的"
+    },
+    {
+      "word": "spider",
+      "meaning": "蜘蛛"
+    },
+    {
+      "word": "spill",
+      "meaning": "洒出"
+    },
+    {
+      "word": "spin",
+      "meaning": "旋转"
+    },
+    {
+      "word": "spinach",
+      "meaning": "菠菜"
+    },
+    {
+      "word": "sponge",
+      "meaning": "海绵"
+    },
+    {
+      "word": "spoon",
+      "meaning": "勺子"
+    },
+    {
+      "word": "sport",
+      "meaning": "体育运动"
+    },
+    {
+      "word": "spring",
+      "meaning": "春天；弹簧"
+    },
+    {
+      "word": "square",
+      "meaning": "正方形"
+    },
+    {
+      "word": "squash",
+      "meaning": "笋瓜"
+    },
+    {
+      "word": "squid",
+      "meaning": "鱿鱼"
+    },
+    {
+      "word": "squirrel",
+      "meaning": "松鼠"
+    },
+    {
+      "word": "stable",
+      "meaning": "马厩"
+    },
+    {
+      "word": "stack",
+      "meaning": "堆放"
+    },
+    {
+      "word": "stadium",
+      "meaning": "体育场"
+    },
+    {
+      "word": "stage",
+      "meaning": "舞台"
+    },
+    {
+      "word": "stair",
+      "meaning": "楼梯台阶"
+    },
+    {
+      "word": "stale",
+      "meaning": "不新鲜的"
+    },
+    {
+      "word": "stamp",
+      "meaning": "邮票"
+    },
+    {
+      "word": "stand",
+      "meaning": "站立"
+    },
+    {
+      "word": "stapler",
+      "meaning": "订书机"
+    },
+    {
+      "word": "star",
+      "meaning": "星形"
+    },
+    {
+      "word": "stare",
+      "meaning": "凝视"
+    },
+    {
+      "word": "starfish",
+      "meaning": "海星"
+    },
+    {
+      "word": "start",
+      "meaning": "开始"
+    },
+    {
+      "word": "station",
+      "meaning": "车站"
+    },
+    {
+      "word": "stay",
+      "meaning": "停留"
+    },
+    {
+      "word": "steady",
+      "meaning": "平稳的"
+    },
+    {
+      "word": "steak",
+      "meaning": "牛排"
+    },
+    {
+      "word": "steam",
+      "meaning": "蒸"
+    },
+    {
+      "word": "steel",
+      "meaning": "钢"
+    },
+    {
+      "word": "steep",
+      "meaning": "陡的"
+    },
+    {
+      "word": "stem",
+      "meaning": "茎"
+    },
+    {
+      "word": "step",
+      "meaning": "台阶"
+    },
+    {
+      "word": "sticky",
+      "meaning": "黏的"
+    },
+    {
+      "word": "still",
+      "meaning": "仍然；静止的"
+    },
+    {
+      "word": "stir",
+      "meaning": "搅动"
+    },
+    {
+      "word": "stomach",
+      "meaning": "胃"
+    },
+    {
+      "word": "stone",
+      "meaning": "石头"
+    },
+    {
+      "word": "stool",
+      "meaning": "凳子"
+    },
+    {
+      "word": "stop",
+      "meaning": "站点"
+    },
+    {
+      "word": "store",
+      "meaning": "店铺"
+    },
+    {
+      "word": "storm",
+      "meaning": "暴风雨"
+    },
+    {
+      "word": "stormy",
+      "meaning": "有暴风雨的"
+    },
+    {
+      "word": "story",
+      "meaning": "故事"
+    },
+    {
+      "word": "stove",
+      "meaning": "炉灶"
+    },
+    {
+      "word": "straight",
+      "meaning": "直的"
+    },
+    {
+      "word": "strange",
+      "meaning": "陌生的"
+    },
+    {
+      "word": "stranger",
+      "meaning": "陌生人"
+    },
+    {
+      "word": "straw",
+      "meaning": "吸管"
+    },
+    {
+      "word": "strawberry",
+      "meaning": "草莓"
+    },
+    {
+      "word": "stream",
+      "meaning": "小溪"
+    },
+    {
+      "word": "street",
+      "meaning": "街道"
+    },
+    {
+      "word": "stretch",
+      "meaning": "伸展"
+    },
+    {
+      "word": "strike",
+      "meaning": "敲击"
+    },
+    {
+      "word": "string",
+      "meaning": "细绳"
+    },
+    {
+      "word": "strong",
+      "meaning": "强壮的"
+    },
+    {
+      "word": "student",
+      "meaning": "学生"
+    },
+    {
+      "word": "studio",
+      "meaning": "工作室"
+    },
+    {
+      "word": "study",
+      "meaning": "学习"
+    },
+    {
+      "word": "subject",
+      "meaning": "学科"
+    },
+    {
+      "word": "submarine",
+      "meaning": "潜水艇"
+    },
+    {
+      "word": "subtract",
+      "meaning": "减"
+    },
+    {
+      "word": "suburb",
+      "meaning": "郊区"
+    },
+    {
+      "word": "subway",
+      "meaning": "地铁"
+    },
+    {
+      "word": "succeed",
+      "meaning": "成功"
+    },
+    {
+      "word": "suck",
+      "meaning": "吸"
+    },
+    {
+      "word": "suddenly",
+      "meaning": "突然"
+    },
+    {
+      "word": "sugar",
+      "meaning": "糖"
+    },
+    {
+      "word": "suit",
+      "meaning": "西装"
+    },
+    {
+      "word": "suitcase",
+      "meaning": "行李箱"
+    },
+    {
+      "word": "sum",
+      "meaning": "总和"
+    },
+    {
+      "word": "summer",
+      "meaning": "夏天"
+    },
+    {
+      "word": "sun",
+      "meaning": "太阳"
+    },
+    {
+      "word": "sunflower",
+      "meaning": "向日葵"
+    },
+    {
+      "word": "sunglasses",
+      "meaning": "太阳镜"
+    },
+    {
+      "word": "sunlight",
+      "meaning": "日光"
+    },
+    {
+      "word": "sunny",
+      "meaning": "晴朗的"
+    },
+    {
+      "word": "sunrise",
+      "meaning": "日出"
+    },
+    {
+      "word": "sunset",
+      "meaning": "日落"
+    },
+    {
+      "word": "sunshine",
+      "meaning": "阳光"
+    },
+    {
+      "word": "supermarket",
+      "meaning": "超市"
+    },
+    {
+      "word": "supper",
+      "meaning": "晚饭"
+    },
+    {
+      "word": "support",
+      "meaning": "支持"
+    },
+    {
+      "word": "sure",
+      "meaning": "确定的"
+    },
+    {
+      "word": "surfing",
+      "meaning": "冲浪"
+    },
+    {
+      "word": "surprised",
+      "meaning": "惊讶的"
+    },
+    {
+      "word": "swallow",
+      "meaning": "吞咽"
+    },
+    {
+      "word": "swamp",
+      "meaning": "沼泽"
+    },
+    {
+      "word": "swan",
+      "meaning": "天鹅"
+    },
+    {
+      "word": "swap",
+      "meaning": "交换"
+    },
+    {
+      "word": "sweater",
+      "meaning": "毛衣"
+    },
+    {
+      "word": "sweep",
+      "meaning": "打扫"
+    },
+    {
+      "word": "sweet",
+      "meaning": "甜的"
+    },
+    {
+      "word": "swim",
+      "meaning": "游泳"
+    },
+    {
+      "word": "swimmer",
+      "meaning": "游泳者"
+    },
+    {
+      "word": "swimming",
+      "meaning": "游泳"
+    },
+    {
+      "word": "swimsuit",
+      "meaning": "泳衣"
+    },
+    {
+      "word": "swing",
+      "meaning": "摇摆"
+    },
+    {
+      "word": "switch",
+      "meaning": "开关"
+    },
+    {
+      "word": "syllable",
+      "meaning": "音节"
+    },
+    {
+      "word": "symbol",
+      "meaning": "符号"
+    },
+    {
+      "word": "syrup",
+      "meaning": "糖浆"
+    },
+    {
+      "word": "table",
+      "meaning": "桌子"
+    },
+    {
+      "word": "tablet",
+      "meaning": "平板电脑"
+    },
+    {
+      "word": "tail",
+      "meaning": "尾巴"
+    },
+    {
+      "word": "take",
+      "meaning": "拿"
+    },
+    {
+      "word": "talk",
+      "meaning": "交谈"
+    },
+    {
+      "word": "tall",
+      "meaning": "高的"
+    },
+    {
+      "word": "tap",
+      "meaning": "水龙头"
+    },
+    {
+      "word": "tape",
+      "meaning": "胶带"
+    },
+    {
+      "word": "tart",
+      "meaning": "果馅小饼"
+    },
+    {
+      "word": "task",
+      "meaning": "任务"
+    },
+    {
+      "word": "taste",
+      "meaning": "品尝"
+    },
+    {
+      "word": "tasty",
+      "meaning": "美味的"
+    },
+    {
+      "word": "taxi",
+      "meaning": "出租车"
+    },
+    {
+      "word": "tea",
+      "meaning": "茶"
+    },
+    {
+      "word": "teach",
+      "meaning": "教"
+    },
+    {
+      "word": "teacher",
+      "meaning": "老师"
+    },
+    {
+      "word": "team",
+      "meaning": "队伍"
+    },
+    {
+      "word": "teammate",
+      "meaning": "队友"
+    },
+    {
+      "word": "tear",
+      "meaning": "撕开"
+    },
+    {
+      "word": "teddy",
+      "meaning": "泰迪熊"
+    },
+    {
+      "word": "teenager",
+      "meaning": "青少年"
+    },
+    {
+      "word": "teeth",
+      "meaning": "牙齿（复数）"
+    },
+    {
+      "word": "telescope",
+      "meaning": "望远镜"
+    },
+    {
+      "word": "television",
+      "meaning": "电视"
+    },
+    {
+      "word": "tell",
+      "meaning": "告诉"
+    },
+    {
+      "word": "temple",
+      "meaning": "寺庙"
+    },
+    {
+      "word": "ten",
+      "meaning": "十"
+    },
+    {
+      "word": "tennis",
+      "meaning": "网球"
+    },
+    {
+      "word": "tent",
+      "meaning": "帐篷"
+    },
+    {
+      "word": "tenth",
+      "meaning": "第十"
+    },
+    {
+      "word": "test",
+      "meaning": "测验"
+    },
+    {
+      "word": "text",
+      "meaning": "文字"
+    },
+    {
+      "word": "textbook",
+      "meaning": "课本"
+    },
+    {
+      "word": "than",
+      "meaning": "比"
+    },
+    {
+      "word": "thank",
+      "meaning": "感谢"
+    },
+    {
+      "word": "theater",
+      "meaning": "剧院"
+    },
+    {
+      "word": "then",
+      "meaning": "那时"
+    },
+    {
+      "word": "there",
+      "meaning": "那里"
+    },
+    {
+      "word": "therefore",
+      "meaning": "因此"
+    },
+    {
+      "word": "thick",
+      "meaning": "厚的"
+    },
+    {
+      "word": "thin",
+      "meaning": "薄的"
+    },
+    {
+      "word": "think",
+      "meaning": "思考"
+    },
+    {
+      "word": "third",
+      "meaning": "第三"
+    },
+    {
+      "word": "thirsty",
+      "meaning": "口渴的"
+    },
+    {
+      "word": "thirteen",
+      "meaning": "十三"
+    },
+    {
+      "word": "thirty",
+      "meaning": "三十"
+    },
+    {
+      "word": "thorn",
+      "meaning": "刺"
+    },
+    {
+      "word": "thoughtful",
+      "meaning": "体贴的"
+    },
+    {
+      "word": "thousand",
+      "meaning": "一千"
+    },
+    {
+      "word": "thread",
+      "meaning": "线"
+    },
+    {
+      "word": "three",
+      "meaning": "三"
+    },
+    {
+      "word": "throat",
+      "meaning": "喉咙"
+    },
+    {
+      "word": "through",
+      "meaning": "穿过"
+    },
+    {
+      "word": "throw",
+      "meaning": "扔"
+    },
+    {
+      "word": "thumb",
+      "meaning": "拇指"
+    },
+    {
+      "word": "thunder",
+      "meaning": "雷声"
+    },
+    {
+      "word": "ticket",
+      "meaning": "票"
+    },
+    {
+      "word": "tide",
+      "meaning": "潮汐"
+    },
+    {
+      "word": "tidy",
+      "meaning": "整洁的"
+    },
+    {
+      "word": "tie",
+      "meaning": "领带"
+    },
+    {
+      "word": "tiger",
+      "meaning": "老虎"
+    },
+    {
+      "word": "tight",
+      "meaning": "紧的"
+    },
+    {
+      "word": "time",
+      "meaning": "时间"
+    },
+    {
+      "word": "tin",
+      "meaning": "锡"
+    },
+    {
+      "word": "tiny",
+      "meaning": "极小的"
+    },
+    {
+      "word": "tire",
+      "meaning": "轮胎"
+    },
+    {
+      "word": "tired",
+      "meaning": "疲倦的"
+    },
+    {
+      "word": "tissue",
+      "meaning": "纸巾"
+    },
+    {
+      "word": "title",
+      "meaning": "标题"
+    },
+    {
+      "word": "toad",
+      "meaning": "蟾蜍"
+    },
+    {
+      "word": "toast",
+      "meaning": "烤面包片"
+    },
+    {
+      "word": "toaster",
+      "meaning": "烤面包机"
+    },
+    {
+      "word": "today",
+      "meaning": "今天"
+    },
+    {
+      "word": "toe",
+      "meaning": "脚趾"
+    },
+    {
+      "word": "together",
+      "meaning": "一起"
+    },
+    {
+      "word": "toilet",
+      "meaning": "马桶"
+    },
+    {
+      "word": "tomato",
+      "meaning": "番茄"
+    },
+    {
+      "word": "tomorrow",
+      "meaning": "明天"
+    },
+    {
+      "word": "tongue",
+      "meaning": "舌头"
+    },
+    {
+      "word": "tonight",
+      "meaning": "今晚"
+    },
+    {
+      "word": "too",
+      "meaning": "太"
+    },
+    {
+      "word": "tool",
+      "meaning": "工具"
+    },
+    {
+      "word": "tooth",
+      "meaning": "牙齿"
+    },
+    {
+      "word": "toothbrush",
+      "meaning": "牙刷"
+    },
+    {
+      "word": "toothpaste",
+      "meaning": "牙膏"
+    },
+    {
+      "word": "torch",
+      "meaning": "火把"
+    },
+    {
+      "word": "tortoise",
+      "meaning": "陆龟"
+    },
+    {
+      "word": "toss",
+      "meaning": "轻抛"
+    },
+    {
+      "word": "total",
+      "meaning": "总数"
+    },
+    {
+      "word": "touch",
+      "meaning": "触摸"
+    },
+    {
+      "word": "tour",
+      "meaning": "游览"
+    },
+    {
+      "word": "tournament",
+      "meaning": "锦标赛"
+    },
+    {
+      "word": "toward",
+      "meaning": "朝向"
+    },
+    {
+      "word": "towel",
+      "meaning": "毛巾"
+    },
+    {
+      "word": "tower",
+      "meaning": "塔"
+    },
+    {
+      "word": "town",
+      "meaning": "城镇"
+    },
+    {
+      "word": "toy",
+      "meaning": "玩具"
+    },
+    {
+      "word": "track",
+      "meaning": "追踪"
+    },
+    {
+      "word": "tractor",
+      "meaning": "拖拉机"
+    },
+    {
+      "word": "trade",
+      "meaning": "交易"
+    },
+    {
+      "word": "traffic",
+      "meaning": "交通"
+    },
+    {
+      "word": "trail",
+      "meaning": "步道"
+    },
+    {
+      "word": "trailer",
+      "meaning": "拖车"
+    },
+    {
+      "word": "train",
+      "meaning": "火车；训练"
+    },
+    {
+      "word": "tram",
+      "meaning": "有轨电车"
+    },
+    {
+      "word": "travel",
+      "meaning": "旅行"
+    },
+    {
+      "word": "tray",
+      "meaning": "托盘"
+    },
+    {
+      "word": "treat",
+      "meaning": "对待"
+    },
+    {
+      "word": "tree",
+      "meaning": "树"
+    },
+    {
+      "word": "triangle",
+      "meaning": "三角形"
+    },
+    {
+      "word": "trick",
+      "meaning": "把戏"
+    },
+    {
+      "word": "tricycle",
+      "meaning": "三轮车"
+    },
+    {
+      "word": "trip",
+      "meaning": "短程旅行"
+    },
+    {
+      "word": "trolley",
+      "meaning": "手推车"
+    },
+    {
+      "word": "trophy",
+      "meaning": "奖杯"
+    },
+    {
+      "word": "trousers",
+      "meaning": "长裤"
+    },
+    {
+      "word": "truck",
+      "meaning": "卡车"
+    },
+    {
+      "word": "true",
+      "meaning": "真实的"
+    },
+    {
+      "word": "trumpet",
+      "meaning": "小号"
+    },
+    {
+      "word": "trunk",
+      "meaning": "树干"
+    },
+    {
+      "word": "trust",
+      "meaning": "信任"
+    },
+    {
+      "word": "truth",
+      "meaning": "真相"
+    },
+    {
+      "word": "try",
+      "meaning": "尝试"
+    },
+    {
+      "word": "tube",
+      "meaning": "管子"
+    },
+    {
+      "word": "tulip",
+      "meaning": "郁金香"
+    },
+    {
+      "word": "tune",
+      "meaning": "曲调"
+    },
+    {
+      "word": "tunnel",
+      "meaning": "隧道"
+    },
+    {
+      "word": "turkey",
+      "meaning": "火鸡"
+    },
+    {
+      "word": "turn",
+      "meaning": "转动"
+    },
+    {
+      "word": "turtle",
+      "meaning": "海龟"
+    },
+    {
+      "word": "tusk",
+      "meaning": "长牙"
+    },
+    {
+      "word": "twelve",
+      "meaning": "十二"
+    },
+    {
+      "word": "twenty",
+      "meaning": "二十"
+    },
+    {
+      "word": "twice",
+      "meaning": "两次"
+    },
+    {
+      "word": "twig",
+      "meaning": "细枝"
+    },
+    {
+      "word": "twin",
+      "meaning": "双胞胎中的一个"
+    },
+    {
+      "word": "twist",
+      "meaning": "拧"
+    },
+    {
+      "word": "two",
+      "meaning": "二"
+    },
+    {
+      "word": "type",
+      "meaning": "打字"
+    },
+    {
+      "word": "ugly",
+      "meaning": "丑陋的"
+    },
+    {
+      "word": "umbrella",
+      "meaning": "雨伞"
+    },
+    {
+      "word": "uncle",
+      "meaning": "叔叔"
+    },
+    {
+      "word": "under",
+      "meaning": "在……下面"
+    },
+    {
+      "word": "understand",
+      "meaning": "理解"
+    },
+    {
+      "word": "underwear",
+      "meaning": "内衣"
+    },
+    {
+      "word": "uneven",
+      "meaning": "不平的"
+    },
+    {
+      "word": "unfair",
+      "meaning": "不公平的"
+    },
+    {
+      "word": "unfold",
+      "meaning": "展开"
+    },
+    {
+      "word": "uniform",
+      "meaning": "制服"
+    },
+    {
+      "word": "universe",
+      "meaning": "宇宙"
+    },
+    {
+      "word": "university",
+      "meaning": "大学"
+    },
+    {
+      "word": "unless",
+      "meaning": "除非"
+    },
+    {
+      "word": "unlock",
+      "meaning": "开锁"
+    },
+    {
+      "word": "unpack",
+      "meaning": "拆包"
+    },
+    {
+      "word": "untie",
+      "meaning": "解开"
+    },
+    {
+      "word": "until",
+      "meaning": "直到"
+    },
+    {
+      "word": "upload",
+      "meaning": "上传"
+    },
+    {
+      "word": "upset",
+      "meaning": "心烦的"
+    },
+    {
+      "word": "upstairs",
+      "meaning": "在楼上"
+    },
+    {
+      "word": "useful",
+      "meaning": "有用的"
+    },
+    {
+      "word": "usually",
+      "meaning": "通常"
+    },
+    {
+      "word": "vacation",
+      "meaning": "假期"
+    },
+    {
+      "word": "vacuum",
+      "meaning": "吸尘器"
+    },
+    {
+      "word": "valley",
+      "meaning": "山谷"
+    },
+    {
+      "word": "valve",
+      "meaning": "阀门"
+    },
+    {
+      "word": "van",
+      "meaning": "厢式车"
+    },
+    {
+      "word": "vanilla",
+      "meaning": "香草味"
+    },
+    {
+      "word": "vase",
+      "meaning": "花瓶"
+    },
+    {
+      "word": "vegetable",
+      "meaning": "蔬菜"
+    },
+    {
+      "word": "very",
+      "meaning": "非常"
+    },
+    {
+      "word": "vest",
+      "meaning": "背心"
+    },
+    {
+      "word": "video",
+      "meaning": "视频"
+    },
+    {
+      "word": "village",
+      "meaning": "村庄"
+    },
+    {
+      "word": "vine",
+      "meaning": "藤蔓"
+    },
+    {
+      "word": "vinegar",
+      "meaning": "醋"
+    },
+    {
+      "word": "violet",
+      "meaning": "紫罗兰色"
+    },
+    {
+      "word": "violin",
+      "meaning": "小提琴"
+    },
+    {
+      "word": "visit",
+      "meaning": "拜访"
+    },
+    {
+      "word": "visitor",
+      "meaning": "访客"
+    },
+    {
+      "word": "voice",
+      "meaning": "嗓音"
+    },
+    {
+      "word": "volcano",
+      "meaning": "火山"
+    },
+    {
+      "word": "volleyball",
+      "meaning": "排球"
+    },
+    {
+      "word": "volunteer",
+      "meaning": "志愿者"
+    },
+    {
+      "word": "vowel",
+      "meaning": "元音"
+    },
+    {
+      "word": "voyage",
+      "meaning": "航海"
+    },
+    {
+      "word": "waffle",
+      "meaning": "华夫饼"
+    },
+    {
+      "word": "wagon",
+      "meaning": "四轮车"
+    },
+    {
+      "word": "waist",
+      "meaning": "腰"
+    },
+    {
+      "word": "wait",
+      "meaning": "等待"
+    },
+    {
+      "word": "waiter",
+      "meaning": "男服务员"
+    },
+    {
+      "word": "waitress",
+      "meaning": "女服务员"
+    },
+    {
+      "word": "wake",
+      "meaning": "醒来"
+    },
+    {
+      "word": "walk",
+      "meaning": "走"
+    },
+    {
+      "word": "wall",
+      "meaning": "墙"
+    },
+    {
+      "word": "wallet",
+      "meaning": "钱包"
+    },
+    {
+      "word": "walnut",
+      "meaning": "核桃"
+    },
+    {
+      "word": "wander",
+      "meaning": "漫步"
+    },
+    {
+      "word": "want",
+      "meaning": "想要"
+    },
+    {
+      "word": "wardrobe",
+      "meaning": "衣柜"
+    },
+    {
+      "word": "warehouse",
+      "meaning": "仓库"
+    },
+    {
+      "word": "warm",
+      "meaning": "温暖的"
+    },
+    {
+      "word": "warn",
+      "meaning": "警告"
+    },
+    {
+      "word": "wash",
+      "meaning": "洗"
+    },
+    {
+      "word": "wasp",
+      "meaning": "黄蜂"
+    },
+    {
+      "word": "watch",
+      "meaning": "手表"
+    },
+    {
+      "word": "water",
+      "meaning": "水"
+    },
+    {
+      "word": "waterfall",
+      "meaning": "瀑布"
+    },
+    {
+      "word": "watermelon",
+      "meaning": "西瓜"
+    },
+    {
+      "word": "wave",
+      "meaning": "波浪"
+    },
+    {
+      "word": "wax",
+      "meaning": "蜡"
+    },
+    {
+      "word": "weak",
+      "meaning": "虚弱的"
+    },
+    {
+      "word": "wear",
+      "meaning": "穿着"
+    },
+    {
+      "word": "weather",
+      "meaning": "天气"
+    },
+    {
+      "word": "web",
+      "meaning": "蛛网"
+    },
+    {
+      "word": "website",
+      "meaning": "网站"
+    },
+    {
+      "word": "weed",
+      "meaning": "杂草"
+    },
+    {
+      "word": "week",
+      "meaning": "星期"
+    },
+    {
+      "word": "weekday",
+      "meaning": "工作日"
+    },
+    {
+      "word": "weekend",
+      "meaning": "周末"
+    },
+    {
+      "word": "weekly",
+      "meaning": "每周"
+    },
+    {
+      "word": "weigh",
+      "meaning": "称重"
+    },
+    {
+      "word": "weight",
+      "meaning": "重量"
+    },
+    {
+      "word": "welcome",
+      "meaning": "欢迎"
+    },
+    {
+      "word": "west",
+      "meaning": "西"
+    },
+    {
+      "word": "western",
+      "meaning": "西方的"
+    },
+    {
+      "word": "wet",
+      "meaning": "湿的"
+    },
+    {
+      "word": "whale",
+      "meaning": "鲸"
+    },
+    {
+      "word": "what",
+      "meaning": "什么"
+    },
+    {
+      "word": "wheat",
+      "meaning": "小麦"
+    },
+    {
+      "word": "wheel",
+      "meaning": "车轮"
+    },
+    {
+      "word": "when",
+      "meaning": "何时"
+    },
+    {
+      "word": "where",
+      "meaning": "哪里"
+    },
+    {
+      "word": "whether",
+      "meaning": "是否"
+    },
+    {
+      "word": "which",
+      "meaning": "哪一个"
+    },
+    {
+      "word": "while",
+      "meaning": "当……时"
+    },
+    {
+      "word": "whisker",
+      "meaning": "动物的胡须"
+    },
+    {
+      "word": "whisper",
+      "meaning": "低语"
+    },
+    {
+      "word": "white",
+      "meaning": "白色"
+    },
+    {
+      "word": "whiteboard",
+      "meaning": "白板"
+    },
+    {
+      "word": "who",
+      "meaning": "谁"
+    },
+    {
+      "word": "whole",
+      "meaning": "完整的"
+    },
+    {
+      "word": "whose",
+      "meaning": "谁的"
+    },
+    {
+      "word": "why",
+      "meaning": "为什么"
+    },
+    {
+      "word": "wide",
+      "meaning": "宽的"
+    },
+    {
+      "word": "width",
+      "meaning": "宽度"
+    },
+    {
+      "word": "wife",
+      "meaning": "妻子"
+    },
+    {
+      "word": "willow",
+      "meaning": "柳树"
+    },
+    {
+      "word": "win",
+      "meaning": "获胜"
+    },
+    {
+      "word": "wind",
+      "meaning": "风"
+    },
+    {
+      "word": "window",
+      "meaning": "窗户"
+    },
+    {
+      "word": "windy",
+      "meaning": "有风的"
+    },
+    {
+      "word": "wing",
+      "meaning": "翅膀"
+    },
+    {
+      "word": "wink",
+      "meaning": "眨一只眼"
+    },
+    {
+      "word": "winner",
+      "meaning": "获胜者"
+    },
+    {
+      "word": "winter",
+      "meaning": "冬天"
+    },
+    {
+      "word": "wipe",
+      "meaning": "擦拭"
+    },
+    {
+      "word": "wire",
+      "meaning": "电线"
+    },
+    {
+      "word": "wise",
+      "meaning": "明智的"
+    },
+    {
+      "word": "wish",
+      "meaning": "愿望"
+    },
+    {
+      "word": "with",
+      "meaning": "和……一起"
+    },
+    {
+      "word": "without",
+      "meaning": "没有"
+    },
+    {
+      "word": "wolf",
+      "meaning": "狼"
+    },
+    {
+      "word": "woman",
+      "meaning": "女人"
+    },
+    {
+      "word": "wonder",
+      "meaning": "想知道"
+    },
+    {
+      "word": "wood",
+      "meaning": "木头"
+    },
+    {
+      "word": "woods",
+      "meaning": "林地"
+    },
+    {
+      "word": "wool",
+      "meaning": "羊毛"
+    },
+    {
+      "word": "word",
+      "meaning": "单词"
+    },
+    {
+      "word": "workbook",
+      "meaning": "练习册"
+    },
+    {
+      "word": "worker",
+      "meaning": "工人"
+    },
+    {
+      "word": "world",
+      "meaning": "世界"
+    },
+    {
+      "word": "worm",
+      "meaning": "蠕虫"
+    },
+    {
+      "word": "worried",
+      "meaning": "担心的"
+    },
+    {
+      "word": "wrap",
+      "meaning": "包好"
+    },
+    {
+      "word": "wrench",
+      "meaning": "扳手"
+    },
+    {
+      "word": "wrestling",
+      "meaning": "摔跤"
+    },
+    {
+      "word": "wrist",
+      "meaning": "手腕"
+    },
+    {
+      "word": "write",
+      "meaning": "写"
+    },
+    {
+      "word": "writer",
+      "meaning": "作家"
+    },
+    {
+      "word": "writing",
+      "meaning": "写作"
+    },
+    {
+      "word": "yard",
+      "meaning": "院子"
+    },
+    {
+      "word": "yawn",
+      "meaning": "打哈欠"
+    },
+    {
+      "word": "year",
+      "meaning": "年"
+    },
+    {
+      "word": "yearly",
+      "meaning": "每年"
+    },
+    {
+      "word": "yellow",
+      "meaning": "黄色"
+    },
+    {
+      "word": "yesterday",
+      "meaning": "昨天"
+    },
+    {
+      "word": "yet",
+      "meaning": "尚未"
+    },
+    {
+      "word": "yogurt",
+      "meaning": "酸奶"
+    },
+    {
+      "word": "young",
+      "meaning": "年轻的"
+    },
+    {
+      "word": "zebra",
+      "meaning": "斑马"
+    },
+    {
+      "word": "zipper",
+      "meaning": "拉链"
+    },
+    {
+      "word": "zoo",
+      "meaning": "动物园"
+    }
+  ]
+}
