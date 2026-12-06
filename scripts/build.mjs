@@ -11,23 +11,23 @@ const templatePath = resolve(root, 'src/index.template.html');
 const stylesheetPath = resolve(root, 'src/app.css');
 const outputPath = resolve(root, 'dist/index.html');
 const gameAssetFiles = new Map([
-  ['__GAME_ASSET_BATTLE_BACKGROUND__', 'battle-background.png'],
-  ['__GAME_ASSET_BLUE_GUARD__', 'blue-guard.png'],
-  ['__GAME_ASSET_BLUE_ARCHER__', 'blue-archer.png'],
-  ['__GAME_ASSET_BLUE_SPEARMAN__', 'blue-spearman.png'],
-  ['__GAME_ASSET_BLUE_MINER__', 'blue-miner.png'],
-  ['__GAME_ASSET_ORANGE_RAIDER__', 'orange-raider.png'],
-  ['__GAME_ASSET_ORANGE_HEAVY__', 'orange-heavy.png'],
-  ['__GAME_ASSET_ORANGE_CROSSBOW__', 'orange-crossbow.png'],
-  ['__GAME_ASSET_ORANGE_MAGMA__', 'orange-magma.png'],
-  ['__GAME_ASSET_BOSS__', 'boss.png'],
+  ['__GAME_ASSET_BATTLE_BACKGROUND__', 'battle-background.webp'],
+  ['__GAME_ASSET_BLUE_GUARD__', 'blue-guard.webp'],
+  ['__GAME_ASSET_BLUE_ARCHER__', 'blue-archer.webp'],
+  ['__GAME_ASSET_BLUE_SPEARMAN__', 'blue-spearman.webp'],
+  ['__GAME_ASSET_BLUE_MINER__', 'blue-miner.webp'],
+  ['__GAME_ASSET_ORANGE_RAIDER__', 'orange-raider.webp'],
+  ['__GAME_ASSET_ORANGE_HEAVY__', 'orange-heavy.webp'],
+  ['__GAME_ASSET_ORANGE_CROSSBOW__', 'orange-crossbow.webp'],
+  ['__GAME_ASSET_ORANGE_MAGMA__', 'orange-magma.webp'],
+  ['__GAME_ASSET_BOSS__', 'boss.webp'],
 ]);
 
 async function inlineGameAssets(bundle) {
   let output = bundle;
   for (const [marker, fileName] of gameAssetFiles) {
     const bytes = await readFile(resolve(root, 'src/assets/game', fileName));
-    const mime = fileName.endsWith('.jpg') ? 'image/jpeg' : 'image/png';
+    const mime = fileName.endsWith('.webp') ? 'image/webp' : 'image/png';
     output = output.replaceAll(marker, `data:${mime};base64,${bytes.toString('base64')}`);
   }
   if (output.includes('__GAME_ASSET_')) throw new Error('游戏图片没有全部嵌入离线页面');
